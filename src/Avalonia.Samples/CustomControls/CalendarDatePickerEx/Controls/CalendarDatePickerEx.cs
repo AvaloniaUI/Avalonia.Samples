@@ -44,18 +44,9 @@ public class CalendarDatePickerEx : CalendarDatePicker
     /// or any object that can be converted to an integer.
     /// </summary>
     /// <param name="offset">the offset in total days.</param>
-    public void SelectDayOffset(object? offset)
+    public void SelectDayOffset(int offset)
     {
-        if (!TryParseOffset(offset, out var offsetInt))
-        {
-            throw new ArgumentException("Offset must be an integer or a string parseable to an integer.",
-                nameof(offset));
-        }
-
-        // Close the popup first. Otherwise, the parsing will kick in and override the selected date.
-        SetCurrentValue(IsDropDownOpenProperty, false);
-
-        if (DateTimeHelper.TryAddDays(DateTime.Today, offsetInt, out var selectedDate)
+        if (DateTimeHelper.TryAddDays(DateTime.Today, offset, out var selectedDate)
             && BlackoutDates?.Contains(selectedDate) != true)
         {
             SetCurrentValue(SelectedDateProperty, selectedDate);
@@ -74,7 +65,7 @@ public class CalendarDatePickerEx : CalendarDatePicker
     protected override void OnDateValidationError(CalendarDatePickerDateValidationErrorEventArgs e)
     {
         base.OnDateValidationError(e);
-
+        
         // Reset the selected date to null on invalid input while retaining the validation error
         SetCurrentValue(SelectedDateProperty, null);
         UpdateDataValidation(TextProperty, BindingValueType.DataValidationError, e.Exception);
@@ -145,39 +136,5 @@ public class CalendarDatePickerEx : CalendarDatePicker
                 : date.ToString(CustomDateFormatString, CultureInfo.CurrentCulture),
             _ => date.ToString(CultureInfo.CurrentCulture.DateTimeFormat.ShortDatePattern, CultureInfo.CurrentCulture)
         };
-    }
-
-    /// <summary>
-    /// A helper method to parse the offset value into an integer. It supports various input types,
-    /// including int, string, and any object that can be converted to an integer.
-    /// </summary>
-    /// <param name="offset">the offset parameter to parse.</param>
-    /// <param name="result">the result of the parsing operation.</param>
-    /// <returns>true if the offset was successfully parsed into an integer, false otherwise.</returns>
-    private static bool TryParseOffset(object? offset, out int result)
-    {
-        result = 0;
-        if (offset is null)
-            return false;
-
-        switch (offset)
-        {
-            case int intVal:
-                result = intVal;
-                return true;
-            case string str when int.TryParse(str, NumberStyles.Integer, CultureInfo.InvariantCulture, out var parsed):
-                result = parsed;
-                return true;
-            default:
-                try
-                {
-                    result = Convert.ToInt32(offset, CultureInfo.InvariantCulture);
-                    return true;
-                }
-                catch
-                {
-                    return false;
-                }
-        }
     }
 }
