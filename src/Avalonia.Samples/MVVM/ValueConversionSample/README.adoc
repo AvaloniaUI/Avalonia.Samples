@@ -141,7 +141,7 @@ parameter:: This is an optional converter parameter. We will see later how we ca
 
 === Step 3: Set up the View
 
-First we need to create a new instance of our `MathAddConverter` and the `ConverterParameter` as a https://docs.avaloniaui.net/docs/styling/resources[[`Resource`\]] which can be used later. We do this inside `Window.Resources`, but it can be done also in `App.axaml` or in any other `Resources`-section.
+First we need to create a new instance of our `MathAddConverter` and the `ConverterParameter` as a https://docs.avaloniaui.net/docs/app-development/resource-dictionary[[`Resource`\]] which can be used later. We do this inside `Window.Resources`, but it can be done also in `App.axaml` or in any other `Resources`-section.
 
 NOTE: Each Resource must have a unique key defined by `x:Key`
 
@@ -168,7 +168,7 @@ NOTE: Each Resource must have a unique key defined by `x:Key`
 </Window>
 ----
 
-Now we can add two https://docs.avaloniaui.net/docs/reference/controls/numericupdown[[`NumericUpDown`\]]-controls to our UI. Both will bind to `Number1` while the second one will use our `Converter` to calculate the sum of `Number1` and the `ConverterParameter` defined in `Resources`. 
+Now we can add two https://docs.avaloniaui.net/controls/input/selectors/numericupdown[[`NumericUpDown`\]]-controls to our UI. Both will bind to `Number1` while the second one will use our `Converter` to calculate the sum of `Number1` and the `ConverterParameter` defined in `Resources`. 
 
 [source,xml]
 ----
@@ -351,7 +351,7 @@ namespace ValueConversionSample.Converter
 
 IMPORTANT: The order of the `values` provided may be important like shown in our sample.  
 
-TIP: The `??` in `C#` can be used to define a default value, if the value provided is `null`. See https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/null-coalescing-operator[[Microsoft Docs\]]
+TIP: The `??` in `C#` can be used to define a default value, if the value provided is `null`. See https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/null-coalescing-operator[[Microsoft Docs\]]
 
 
 === Step 3: Setup the View
@@ -377,7 +377,7 @@ Again we need to add a new `MathMultiConverter` into our `Resources` section:
 </Window>
 ----
 
-Our view will consist of one https://docs.avaloniaui.net/docs/reference/controls/combobox[[`ComboBox`\]] and two `NumericUpDown`-controls. In the `ComboBox` the user can select one of the available operators. 
+Our view will consist of one https://docs.avaloniaui.net/controls/input/selectors/combobox[[`ComboBox`\]] and two `NumericUpDown`-controls. In the `ComboBox` the user can select one of the available operators. 
 
 The result will be shown in another `NumericUpDown`-control, which is read-only. As we cannot convert back, a user input is not allowed here. As you can see we use a `MultiBinding` with three nested `Bindings`:
 
@@ -416,7 +416,7 @@ The result will be shown in another `NumericUpDown`-control, which is read-only.
 </Grid>
 ----
 
-WARNING: Input-controls have `Properties` that binds `TwoWay` by default, like `TextBox.Text` or `NumericUpDown.Value`. If you require a `OneWay-Binding`, you must set the https://docs.avaloniaui.net/docs/data-binding/bindings#binding-modes[[`BindingMode`\]] to `OneWay` on your own. Otherwise your App will fail when trying to update the `Binding`. 
+WARNING: Input-controls have `Properties` that binds `TwoWay` by default, like `TextBox.Text` or `NumericUpDown.Value`. If you require a `OneWay-Binding`, you must set the https://docs.avaloniaui.net/docs/data-binding/introduction-to-data-binding#binding-modes[[`BindingMode`\]] to `OneWay` on your own. Otherwise your App will fail when trying to update the `Binding`. 
 
 
 === Step 4: See it in action

@@ -255,7 +255,7 @@ public override string ToString()
 }
 ----
 
-TIP: We are using string interpolation to format the string. See the https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated[[Microsoft Docs\]] for more info.
+TIP: We are using string interpolation to format the string. See the https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated[[Microsoft Docs\]] for more info.
 
 === Step 7: Run the App again
 
@@ -377,7 +377,7 @@ Now we can add the more specific `DataTemplates` for `Student` and `Teacher`. As
 </Window.DataTemplates>
 ----
 
-TIP: We use `StringFormat` in the `Bindings`. if you want to know more about it, read more about it in the https://docs.avaloniaui.net/docs/data-binding/bindings#binding-stringformat[[docs\]]
+TIP: We use `StringFormat` in the `Bindings`. if you want to know more about it, read more about it in the https://docs.avaloniaui.net/docs/data-binding/data-binding-syntax#string-formatting[[docs\]]
 
 WARNING: The order of DataTemplates can be important. You need to order them from most-specific to least-specific (e.g. `Poodle -> Dog -> Animal` not `Animal -> Dog -> Poodle`). https://docs.avaloniaui.net/docs/templates/data-templates#evaluation-order[[more in the docs\]] 
 

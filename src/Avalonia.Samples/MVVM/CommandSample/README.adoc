@@ -48,7 +48,7 @@ In case you want to refresh your knowledge, visit the link:../BasicMvvmSample[[B
 
 === ICommand
 
-If a class implements the https://docs.microsoft.com/en-us/dotnet/api/system.windows.input.icommand?view=net-6.0[[`ICommand`\]] interface, it can be used to execute a `Method` in your `Model` or `ViewModel`.  Moreover, the interface allows you to easily enable or disable the `Control` (most often a `Button`), that your `Command` is bound to. 
+If a class implements the https://learn.microsoft.com/en-us/dotnet/api/system.windows.input.icommand[[`ICommand`\]] interface, it can be used to execute a `Method` in your `Model` or `ViewModel`.  Moreover, the interface allows you to easily enable or disable the `Control` (most often a `Button`), that your `Command` is bound to. 
 
 The interface has three members:
 
@@ -58,7 +58,7 @@ Execute(Object):: Defines the method to be called when the command is invoked.
 
 CanExecuteChanged-Event:: Occurs when changes occur that affect whether or not the command should execute.
 
-_Definitions copied from https://docs.microsoft.com/en-us/dotnet/api/system.windows.input.icommand?view=net-6.0_
+_Definitions copied from https://learn.microsoft.com/en-us/dotnet/api/system.windows.input.icommand_
 
 ==== ReactiveCommand and RelayCommand
 
@@ -110,7 +110,7 @@ public class MainViewModel : ViewModelBase
 ----
 
 
-We want to store a record of our conversation with HAL-9000.  We use an https://docs.microsoft.com/en-us/dotnet/api/system.collections.objectmodel.observablecollection-1?view=net-6.0[`[ObservableCollection\]`], because this collection will notify our UI whenever a line was added or removed. In the file `ReactiveUiCommandsViewModel` add the following lines:
+We want to store a record of our conversation with HAL-9000.  We use an https://learn.microsoft.com/en-us/dotnet/api/system.collections.objectmodel.observablecollection-1[`[ObservableCollection\]`], because this collection will notify our UI whenever a line was added or removed. In the file `ReactiveUiCommandsViewModel` add the following lines:
 
 .ReactiveUiCommandsViewModel.cs
 [source,csharp]
@@ -176,7 +176,7 @@ private void OpenThePodBayDoors()
 }
 ----
 
-Last but not least we need to initialize our `Command` before we can use it. We will do this in our https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/constructors[`[Constructor\]`] as shown below. We create our Commands using https://www.reactiveui.net/documentation/handbook/commands/[`[ReactiveCommand.Create()\]`] method which will take a method or a lambda as a parameter.
+Last but not least we need to initialize our `Command` before we can use it. We will do this in our https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/constructors[`[Constructor\]`] as shown below. We create our Commands using https://www.reactiveui.net/documentation/handbook/commands/[`[ReactiveCommand.Create()\]`] method which will take a method or a lambda as a parameter.
 
 .ReactiveUiCommandsViewModel.cs
 [source,csharp]
@@ -216,9 +216,9 @@ private void OpenThePodBayDoorsFellowRobot(string? robotName)
 }
 ----
 
-TIP: We use string interpolation in the above method. If you want to learn more about it visit https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated[[Microsoft Docs\]].
+TIP: We use string interpolation in the above method. If you want to learn more about it visit https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated[[Microsoft Docs\]].
 
-Again we have to initialize our command in the constructor. We will first create an https://docs.microsoft.com/en-us/dotnet/api/system.iobservable-1?view=net-6.0[[`Observable`\]] using `ReactiveUI's` https://www.reactiveui.net/documentation/handbook/when-any/#watching-single-property[[`WhenAnyValue`\]] which will listen to `RobotName`. The `Observable` will automatically enable our `Command` whenever `RobotName` is not null or empty and disable the `Command` whenever `RobotName` is `null` or empty. Add the following lines to our constructor: 
+Again we have to initialize our command in the constructor. We will first create an https://learn.microsoft.com/en-us/dotnet/api/system.iobservable-1[[`Observable`\]] using `ReactiveUI's` https://www.reactiveui.net/documentation/handbook/when-any/#watching-single-property[[`WhenAnyValue`\]] which will listen to `RobotName`. The `Observable` will automatically enable our `Command` whenever `RobotName` is not null or empty and disable the `Command` whenever `RobotName` is `null` or empty. Add the following lines to our constructor: 
 
 
 .ReactiveUiCommandsViewModel.cs
@@ -241,7 +241,7 @@ NOTE: This time we used `ReactiveCommand.Create<string?>`. the part between `<>`
 === Step 5: Create "Open the Pod Bay sequence" - Async Command
 
 Many operations have multiple steps, and we want to keep the user interface responsive while
-we wait for the sequence of operations to complete. One way to do this in `C#` is to use https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/[[`async / await`\]] in combination with https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-6.0[[`Tasks`\]] to run things in the background while not blocking the UI. 
+we wait for the sequence of operations to complete. One way to do this in `C#` is to use https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/[[`async / await`\]] in combination with https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task[[`Tasks`\]] to run things in the background while not blocking the UI. 
 
 Let's add the `Command` and the `Task` to our `ViewModel`:
 
@@ -476,7 +476,7 @@ public class MainViewModel : ViewModelBase
 }
 ----
 
-We want to store a record of our conversation with HAL-9000.  We use an https://docs.microsoft.com/en-us/dotnet/api/system.collections.objectmodel.observablecollection-1?view=net-6.0[`[ObservableCollection\]`], because this collection will notify out UI whenever a line was added or removed. In the file `CommunityToolkitCommandsViewModel` add the following lines:
+We want to store a record of our conversation with HAL-9000.  We use an https://learn.microsoft.com/en-us/dotnet/api/system.collections.objectmodel.observablecollection-1[`[ObservableCollection\]`], because this collection will notify out UI whenever a line was added or removed. In the file `CommunityToolkitCommandsViewModel` add the following lines:
 
 .CommunityToolkitCommandsViewModel.cs
 [source,csharp]
@@ -578,7 +578,7 @@ As you can see above we have also introduced a method called `CanRobotOpenTheDoo
 === Step 4: Create "Open the Pod Bay sequence" - Async Command
 
 Many operations have multiple steps and we want to keep the user interface responsive while
-we wait for sequence of operations to complete. One way to do this in `C#` is to use https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/[[`async / await`\]] in combination with https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-6.0[[`Tasks`\]] to run things in the background while not blocking the UI.
+we wait for sequence of operations to complete. One way to do this in `C#` is to use https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/[[`async / await`\]] in combination with https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task[[`Tasks`\]] to run things in the background while not blocking the UI.
 
 Let's add the `Command` and the `Task` to our `ViewModel`:
 
@@ -664,4 +664,4 @@ image::_docs/command_sample_result.gif[Result]
 Beside the options shown above, you can also try out other `ICommand` implementations. Here are a few to try: 
 
 - https://prismlibrary.com/docs/commands/commanding[[DelegateCommand\]] from `Prism Library`
-- https://docs.avaloniaui.net/docs/guides/data-binding/how-to-bind-to-a-command-without-reactiveui[[Avalonia can bind to methods\]]
+- https://docs.avaloniaui.net/docs/data-binding/binding-to-commands[[Avalonia can bind to methods\]]

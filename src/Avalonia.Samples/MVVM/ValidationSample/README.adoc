@@ -25,7 +25,7 @@ endif::[]
 
 
 // Write a short summary here what this examples does
-This example will show you how to https://docs.avaloniaui.net/docs/guides/development-guides/data-validation[[validate properties\]] and display an error message to the user if the entered values are invalid. For example, if the user should enter their e-mail address into a `TextBox`, the "@"-character is required and the `TextBox` may not be empty.
+This example will show you how to https://docs.avaloniaui.net/docs/app-development/data-validation[[validate properties\]] and display an error message to the user if the entered values are invalid. For example, if the user should enter their e-mail address into a `TextBox`, the "@"-character is required and the `TextBox` may not be empty.
 
 
 
@@ -60,7 +60,7 @@ In the first approach, we will show you how to use https://learn.microsoft.com/e
 
 === Step 1: Enable data annotations validation
 
-Beginning with Avalonia 12, the `DataAnnotations` validation is disabled by default. If you want to use this option, you have to https://docs.avaloniaui.net/docs/guides/development-guides/data-validation#manage-validationplugins[[enable the DataAnnotationsValidator\]] in your app.
+Beginning with Avalonia 12, the `DataAnnotations` validation is disabled by default. If you want to use this option, you have to https://docs.avaloniaui.net/docs/app-development/data-validation#enable-dataannotationsvalidationplugin[[enable the DataAnnotationsValidator\]] in your app.
 
 .*Program.cs*
 [source,diff]
@@ -373,9 +373,6 @@ In your IDE, hit `Run` or `Debug` to see the result:
 
 image::_docs/option2.png[Result Option 2]
 {nbsp}
-
-NOTE: *Note:* Some `MVVM` frameworks, like the https://learn.microsoft.com/en-us/windows/communitytoolkit/mvvm/observablevalidator[[Windows MVVM Community Toolkit\]], implement the `INotifyDataErrorInfo` interface and use https://learn.microsoft.com/en-us/dotnet/api/system.componentmodel.dataannotations.validationattribute[[`DataAnnotations`\]] to run the validation. In this case, you may end up seeing your validation twice. Consider https://docs.avaloniaui.net/docs/guides/development-guides/data-validation#manage-validationplugins[[disabling one of the validators\]] in your app.
-
 
 == Approach 3 : Validate a Property using Exceptions inside setters
 

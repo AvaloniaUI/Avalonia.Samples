@@ -80,7 +80,7 @@ public class DialogManager
 }
 ----
 
-In the next step we add an https://docs.avaloniaui.net/docs/concepts/attached-property[[AttachedProperty]] to our dialog manager, which we call `Register`. Later we can bind any `IDialogParticipant` to this property from every available `Visual` in our `Views`.
+In the next step we add an https://docs.avaloniaui.net/docs/custom-controls/defining-properties[[AttachedProperty]] to our dialog manager, which we call `Register`. Later we can bind any `IDialogParticipant` to this property from every available `Visual` in our `Views`.
 
 [source,cs]
 ----
