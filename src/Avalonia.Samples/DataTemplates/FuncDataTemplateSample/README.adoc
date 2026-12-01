@@ -53,7 +53,7 @@ You should already know what a `DataTemplate` is and how it works in Avalonia. I
 
 === FuncDataTemplate
 
-The class `FuncDataTemplate` provides a `DataTemplate` for a given `object`. Most of the time you will want to use the generic version. You can pass lambda expressions for building the template and if the given `object` matches to this `DataTemplate`. Please see the http://reference.avaloniaui.net/api/Avalonia.Controls.Templates/FuncDataTemplate_1/[[API Reference\]] for more information. 
+The class `FuncDataTemplate` provides a `DataTemplate` for a given `object`. Most of the time you will want to use the generic version. You can pass lambda expressions for building the template and if the given `object` matches to this `DataTemplate`. Please see the https://docs.avaloniaui.net/docs/data-templates/creating-data-templates-in-code[[docs\]] for more information. 
 
 NOTE: If you are not familiar with lambda expressions, please visit the https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions[[Microsoft Docs\]] for more information.
 

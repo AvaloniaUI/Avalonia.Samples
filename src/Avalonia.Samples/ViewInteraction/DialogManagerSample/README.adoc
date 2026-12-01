@@ -50,7 +50,7 @@ MVVM, Dialog, FileDialogs, TopLevel, Clipboard, DialogManager, CommunityToolkit.
 
 == Before we start
 
-We assume you already know how the MVVM pattern works and how dialogs, such as file dialogs, can be shown in general. You should also know what a https://docs.avaloniaui.net/docs/concepts/toplevel[[TopLevel\]]-control in Avalonia is and what it can be used for.
+We assume you already know how the MVVM pattern works and how dialogs, such as file dialogs, can be shown in general. You should also know what a https://docs.avaloniaui.net/docs/fundamentals/top-level[[TopLevel\]]-control in Avalonia is and what it can be used for.
 
 NOTE: In this sample we will use the https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/[[CommunityToolkit.MVVM\]]-package, which provides source generators for less boilerplate code. Please check out their docs if you want to learn more about this. (https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/generators/overview)
 

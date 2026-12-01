@@ -25,7 +25,7 @@ endif::[]
 
 
 // Write a short summary here what this examples does
-This example will show you how to use `Interactions` to show https://docs.avaloniaui.net/docs/basics/user-interface/file-dialogs[[dialogs\]] in your MVVM application
+This example will show you how to use `Interactions` to show https://docs.avaloniaui.net/docs/services/file-dialogs[[dialogs\]] in your MVVM application
 
 
 
@@ -51,14 +51,14 @@ MVVM, Dialog, FileDialogs, TopLevel, Clipboard
 
 == Before we start
 
-We assume you already know how the MVVM pattern works and how dialogs, such as file dialogs, can be shown in general. You should also know what a https://docs.avaloniaui.net/docs/concepts/toplevel[[TopLevel\]]-control in Avalonia is and what it can be used for. 
+We assume you already know how the MVVM pattern works and how dialogs, such as file dialogs, can be shown in general. You should also know what a https://docs.avaloniaui.net/docs/fundamentals/top-level[[TopLevel\]]-control in Avalonia is and what it can be used for. 
 
 
 == Solution 1 : Use ReactiveUI-Interactions
 
 WARNING: Solution 1 requires the use of Avalonia 11.2.0 or higher due to a breaking change in ReactiveUI.
 
-In this section you will learn how to use Reactive UI https://www.reactiveui.net/documentation/handbook/interactions/[[`Interactions`\]] to interact with your `View`.
+In this section you will learn how to use Reactive UI https://www.reactiveui.net/documentation/reactiveui/handbook/interactions/[[`Interactions`\]] to interact with your `View`.
 
 === Step 1: Set up the ViewModel 
 
@@ -182,7 +182,7 @@ And this is what the final class looks like:
 ----
 /// <summary>
 /// Simple implementation of Interaction pattern from ReactiveUI framework.
-/// https://www.reactiveui.net/documentation/handbook/interactions/
+/// https://www.reactiveui.net/documentation/reactiveui/handbook/interactions/
 /// </summary>
 public sealed class CustomInteraction<TInput, TOutput> : IDisposable, ICommand
 {

@@ -64,7 +64,7 @@ internal class ScoreRenderer : ICustomDrawOperation
         }
         
         // Otherwise use SkiaSharp to render the text and apply some glow-effect.
-        // Find the SkiaSharp-API here: https://learn.microsoft.com/en-us/dotnet/api/skiasharp?view=skiasharp-3.119
+        // Find the SkiaSharp-API here: https://learn.microsoft.com/en-us/dotnet/api/skiasharp
         else
         {
             using var lease = leaseFeature.Lease();

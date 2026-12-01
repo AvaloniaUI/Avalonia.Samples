@@ -78,7 +78,7 @@ DirectProperty:: A `DirectProperty` is a property which can only be read and set
 
 AttachedProperty:: An `AttachedProperty` is a property that can be set on any `Control`, even it doesn't define the property on its own (e.g.: `Grid.Row`, `DockPanel.Dock`, …)
 
-If you want to learn more about `AvaloniaProperties` please visit the https://docs.avaloniaui.net/docs/basics/user-interface/controls/creating-controls/defining-properties[[Documentation\]]
+If you want to learn more about `AvaloniaProperties` please visit the https://docs.avaloniaui.net/docs/custom-controls/defining-properties[[Documentation\]]
 
 
 === ControlTemplates
@@ -89,7 +89,7 @@ TemplateParts::
 Some `Controls` require specific `Controls` inside the the `ControlTemplate`, which also needs to have a defined name to reference them inside the code behind. By convention these controls have a name with the prefix `"PART_"`. For example, you can use this to listen to events of these template parts.
 
 TemplateBinding:: 
-Inside `ControlTemplates` you can make use of a special `Binding` called `TemplateBinding`. To learn more about them, please visit the https://docs.avaloniaui.net/docs/guides/custom-controls/how-to-create-templated-controls#data-binding[[Documentation\]].
+Inside `ControlTemplates` you can make use of a special `Binding` called `TemplateBinding`. To learn more about them, please visit the https://docs.avaloniaui.net/docs/custom-controlshow-to-create-templated-controls#data-binding[[Documentation\]].
 
 
 === The concept of the Rating-Control

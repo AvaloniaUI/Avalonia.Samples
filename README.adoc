@@ -1,4 +1,4 @@
-= Avalonia image:_docs/_Assets/Logo.svg[link=https://www.avaloniaui.net] Samples 
+= Avalonia image:_docs/_Assets/Logo.svg[link=https://avaloniaui.net/] Samples 
 ifndef::env-github[]
 :toc: left
 endif::[]
@@ -261,10 +261,7 @@ Is anything missing? Have you found an error? Have you found an outdated sample?
 
 Fantastic! Your contribution is welcome.
 
-NOTE: Before you start, make sure you have read the Code of Conduct.
-
-=== Code of Conduct
-This project has adopted the code of conduct defined by the Contributor Covenant to clarify expected behavior in our community. For more information see the https://dotnetfoundation.org/code-of-conduct[Contributor Covenant Code of Conduct].
+NOTE: Before you start, make sure you have read the https://github.com/AvaloniaUI/Avalonia#contributing[[contribution guideline\]]
 
 [#_issues_and_feature_requests]
 === Issues and Feature Requests
