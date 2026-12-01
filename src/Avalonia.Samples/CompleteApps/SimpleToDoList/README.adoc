@@ -243,7 +243,7 @@ public ToDoItem GetToDoItem()
 }
 ----
 
-See link:ViewModels/ToDoItemViewModel.cs[[`ToDoItemViewModel`\]] for the completed view model file.
+See https://github.com/AvaloniaUI/Avalonia.Samples/blob/main/src/Avalonia.Samples/CompleteApps/SimpleToDoList/ViewModels/ToDoItemViewModel.cs[[`ToDoItemViewModel`\]] for the completed view model file.
 
 ==== Main view model
 
@@ -346,7 +346,7 @@ private void RemoveItem(ToDoItemViewModel item)
 }
 ----
 
-See link:ViewModels/MainViewModel.cs[[`MainViewModel`\]] for the completed view model file.
+See https://github.com/AvaloniaUI/Avalonia.Samples/blob/main/src/Avalonia.Samples/CompleteApps/SimpleToDoList/ViewModels/MainViewModel.cs[[`MainViewModel`\]] for the completed view model file.
 
 === Step 4: Set up the view
 
@@ -572,7 +572,7 @@ To display icons, use https://docs.avaloniaui.net/controls/media/pathicon[[`Path
 
 WARNING: *Warning:* If you use an icon from an online icon gallery, make sure the license suits your needs.
 
-Start by defining the icon data as `StreamGeometry` in your `Application.Resources`. You can use any icon data you wish, but to replicate the icons used in this sample, you can refer to link:App.axaml[[the completed `App.axaml` file]].
+Start by defining the icon data as `StreamGeometry` in your `Application.Resources`. You can use any icon data you wish, but to replicate the icons used in this sample, you can refer to https://github.com/AvaloniaUI/Avalonia.Samples/blob/main/src/Avalonia.Samples/CompleteApps/SimpleToDoList/App.axaml[[the completed `App.axaml` file]].
 
 .*App.axaml*
 [source,xml]
