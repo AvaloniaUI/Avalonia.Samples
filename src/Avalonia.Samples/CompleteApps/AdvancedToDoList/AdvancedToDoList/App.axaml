@@ -57,6 +57,10 @@
                 <MergeResourceInclude Source="Assets/Icons.axaml" />
             </ResourceDictionary.MergedDictionaries>
         </ResourceDictionary>
+        
+        <!-- Override default Progressbar height by overring the resources -->
+        <x:Double x:Key="ProgressBarMinHeight">18</x:Double>
+        <x:Double x:Key="ProgressBarTrackHeight">18</x:Double>
     </Application.Resources>
 
     <Application.Styles>
@@ -119,6 +123,11 @@
                 <Setter Property="Background" Value="Transparent" />
                 <Setter Property="Opacity" Value="0.5" />
             </Style>
+        </Style>
+        
+        <!-- Progressbar -->
+        <Style Selector="ProgressBar">
+            <Setter Property="CornerRadius" Value="5" />
         </Style>
     </Application.Styles>
 </Application>
