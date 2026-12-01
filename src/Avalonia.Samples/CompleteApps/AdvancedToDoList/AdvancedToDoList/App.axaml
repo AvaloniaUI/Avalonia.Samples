@@ -1,4 +1,3 @@
-
 <Application x:Class="AdvancedToDoList.App"
              xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -34,7 +33,9 @@
                     Background="{Binding Color, Converter={x:Static converters:BrushConverters.ColorToBrushConverter}}"
                     CornerRadius="30"
                     ToolTip.Tip="{Binding Description}">
-                <TextBlock Foreground="{Binding Color, Converter={x:Static converters:BrushConverters.ColorToForegroundBrushConverter}}" Text="{Binding Name}" />
+                <TextBlock
+                    Foreground="{Binding Color, Converter={x:Static converters:BrushConverters.ColorToForegroundBrushConverter}}"
+                    Text="{Binding Name}" />
             </Border>
         </DataTemplate>
 
@@ -56,11 +57,11 @@
                 <!-- Shared icon resources -->
                 <MergeResourceInclude Source="Assets/Icons.axaml" />
             </ResourceDictionary.MergedDictionaries>
+
+            <!-- Override default Progressbar height by overring the resources -->
+            <x:Double x:Key="ProgressBarMinHeight">18</x:Double>
+            <x:Double x:Key="ProgressBarTrackHeight">18</x:Double>
         </ResourceDictionary>
-        
-        <!-- Override default Progressbar height by overring the resources -->
-        <x:Double x:Key="ProgressBarMinHeight">18</x:Double>
-        <x:Double x:Key="ProgressBarTrackHeight">18</x:Double>
     </Application.Resources>
 
     <Application.Styles>
@@ -68,15 +69,15 @@
         <Fluent2Theme>
             <Fluent2Theme.Palettes>
                 <ColorPaletteResources x:Key="Dark"
-                                       Accent="#FF3578E5"/>
+                                       Accent="#FF3578E5" />
                 <ColorPaletteResources x:Key="Light"
-                                       Accent="#FF3578E5"/>
+                                       Accent="#FF3578E5" />
             </Fluent2Theme.Palettes>
         </Fluent2Theme>
-        
+
         <!-- Custom shared controls theme -->
         <themes:SharedControlTheme />
-        
+
         <!-- ColorPicker theme -->
         <StyleInclude Source="avares://Avalonia.Controls.ColorPicker/Themes/Fluent2.axaml" />
 
@@ -115,8 +116,10 @@
         <Style Selector="Button.toolBar, ToggleButton.toolBar">
             <Setter Property="Width" Value="32" />
             <Setter Property="Height" Value="32" />
-            <Setter Property="CornerRadius" Value="{Binding $self.Bounds, Converter={x:Static converters:BoundsToCornerRadiusConverter.Instance}}" />
-            <Setter Property="ContentTemplate" Value="{x:Static controls:HamburgerMenuItemIconTemplateSelector.Instance}" />
+            <Setter Property="CornerRadius"
+                    Value="{Binding $self.Bounds, Converter={x:Static converters:BoundsToCornerRadiusConverter.Instance}}" />
+            <Setter Property="ContentTemplate"
+                    Value="{x:Static controls:HamburgerMenuItemIconTemplateSelector.Instance}" />
             <Setter Property="Background" Value="Transparent" />
             <Setter Property="Padding" Value="4" />
             <Style Selector="^:disabled /template/ ContentPresenter#PART_ContentPresenter">
@@ -124,7 +127,7 @@
                 <Setter Property="Opacity" Value="0.5" />
             </Style>
         </Style>
-        
+
         <!-- Progressbar -->
         <Style Selector="ProgressBar">
             <Setter Property="CornerRadius" Value="5" />
