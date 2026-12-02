@@ -55,7 +55,7 @@ ToDo-List, complete app, MVVM, CommunityToolkit.MVVM, source generator, styles, 
 
 This sample assumes that you have basic knowledge about the following topics:
 
-- How to create a https://docs.avaloniaui.net/docs/get-started/starter-tutorial/create-a-project[[new Avalonia project\]]
+- How to create a https://docs.avaloniaui.net/docs/get-started/create-your-first-project[[new Avalonia project\]]
 - Some basics about C# and https://docs.avaloniaui.net/docs/get-started/starter-tutorial[[XAML\]]
 - What the link:../../MVVM/BasicMvvmSample[[MVVM pattern\]] (Model-View-ViewModel) is and how it works
 - What a link:../../MVVM/CommandSample[[Command\]] is and how it works

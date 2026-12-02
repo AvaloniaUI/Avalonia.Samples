@@ -89,7 +89,7 @@ TemplateParts::
 Some `Controls` require specific `Controls` inside the the `ControlTemplate`, which also needs to have a defined name to reference them inside the code behind. By convention these controls have a name with the prefix `"PART_"`. For example, you can use this to listen to events of these template parts.
 
 TemplateBinding:: 
-Inside `ControlTemplates` you can make use of a special `Binding` called `TemplateBinding`. To learn more about them, please visit the https://docs.avaloniaui.net/docs/custom-controls/how-to-create-templated-controls#data-binding[[Documentation\]].
+Inside `ControlTemplates` you can make use of a special `Binding` called `TemplateBinding`. To learn more about them, please visit the https://docs.avaloniaui.net/docs/custom-controls/templated-controls#templatebinding[[Documentation\]].
 
 
 === The concept of the Rating-Control
