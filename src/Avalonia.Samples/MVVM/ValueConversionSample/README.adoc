@@ -53,24 +53,24 @@ In case you want to refresh your knowledge, visit the link:../BasicMvvmSample[[B
 
 === IValueConverter
 
-If your class implements http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IValueConverter/[[`IValueConverter`\]], it can be used to convert a value provided by a `Binding` into any other `object`. The interface implements the following members:
+If your class implements https://docs.avaloniaui.net/api/avalonia/data/converters/ivalueconverter[[`IValueConverter`\]], it can be used to convert a value provided by a `Binding` into any other `object`. The interface implements the following members:
 
-Convert:: This method will be called from your `Binding` when a new value is provided by the `Property` you bind to. For details about the parameters and return value, see the http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IValueConverter/E7851E09[[API Reference\]].
+Convert:: This method will be called from your `Binding` when a new value is provided by the `Property` you bind to. For details about the parameters and return value, see the https://docs.avaloniaui.net/api/avalonia/data/converters/ivalueconverter[[API Reference\]].
 
-ConvertBack:: This method will be called from your `Binding` when a new value is provided by the user interface and will set the bound `Property` in your `ViewModel`. For details about the parameters and return value, see the http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IValueConverter/6880ABBD[[API Reference\]].
+ConvertBack:: This method will be called from your `Binding` when a new value is provided by the user interface and will set the bound `Property` in your `ViewModel`. For details about the parameters and return value, see the https://docs.avaloniaui.net/api/avalonia/data/converters/ivalueconverter[[API Reference\]].
 
-WARNING: You should not throw exceptions inside your converter. If the value is not convertible, return a http://reference.avaloniaui.net/api/Avalonia.Data/BindingNotification/[[`BindingNotification`\]] in an error state or http://reference.avaloniaui.net/api/Avalonia.Data/BindingOperations/788823DA[[`BindingOperations.DoNothing`\]] if your converter should just not do anything. 
+WARNING: You should not throw exceptions inside your converter. If the value is not convertible, return a https://docs.avaloniaui.net/api/avalonia/data/bindingnotification[[`BindingNotification`\]] in an error state or https://docs.avaloniaui.net/api/avalonia/data/bindingoperations[[`BindingOperations.DoNothing`\]] if your converter should just not do anything. 
 
-TIP: If you don't want to support `Convert` or `ConvertBack`, you can simply return http://reference.avaloniaui.net/api/Avalonia.Data/BindingOperations/788823DA[[`BindingOperations.DoNothing`\]]. This will prevent the `Binding` from updating. 
+TIP: If you don't want to support `Convert` or `ConvertBack`, you can simply return https://docs.avaloniaui.net/api/avalonia/data/bindingoperations[[`BindingOperations.DoNothing`\]]. This will prevent the `Binding` from updating. 
 
 === IMultiValueConverter
 
-If your class implements http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IMultiValueConverter/[[`IMultiValueConverter`\]], it can be used to convert an array of values provided by a `MultiBinding` into any `object`. The interface implements the following member:
+If your class implements https://docs.avaloniaui.net/api/avalonia/data/converters/imultivalueconverter[[`IMultiValueConverter`\]], it can be used to convert an array of values provided by a `MultiBinding` into any `object`. The interface implements the following member:
 
-Convert:: This method will be called from your `Binding` when a new value is provided by the `Property` you bind to. For details about the parameters and return value, see the http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IMultiValueConverter/38695B84[[API Reference\]].
+Convert:: This method will be called from your `Binding` when a new value is provided by the `Property` you bind to. For details about the parameters and return value, see the https://docs.avaloniaui.net/api/avalonia/data/converters/imultivalueconverter[[API Reference\]].
 
 
-WARNING: You should not throw exceptions inside your converter. If the value is not convertible, return a http://reference.avaloniaui.net/api/Avalonia.Data/BindingNotification/[[`BindingNotification`\]] in an error state or http://reference.avaloniaui.net/api/Avalonia.Data/BindingOperations/788823DA[[`BindingOperations.DoNothing`\]] if your converter should just not do anything. 
+WARNING: You should not throw exceptions inside your converter. If the value is not convertible, return a https://docs.avaloniaui.net/api/avalonia/data/bindingnotification[[`BindingNotification`\]] in an error state or https://docs.avaloniaui.net/api/avalonia/data/bindingoperations[[`BindingOperations.DoNothing`\]] if your converter should just not do anything. 
 
 NOTE: Other than in `IValueConverter` the method `ConvertBack` is not present for `IMultiValueConverter`. 
 

@@ -2097,17 +2097,17 @@ pre.rouge .gs {
 <div class="sect2">
 <h3 id="_ivalueconverter">IValueConverter</h3>
 <div class="paragraph">
-<p>If your class implements <a href="http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IValueConverter/">[<code>IValueConverter</code>]</a>, it can be used to convert a value provided by a <code>Binding</code> into any other <code>object</code>. The interface implements the following members:</p>
+<p>If your class implements <a href="https://docs.avaloniaui.net/api/avalonia/data/converters/ivalueconverter">[<code>IValueConverter</code>]</a>, it can be used to convert a value provided by a <code>Binding</code> into any other <code>object</code>. The interface implements the following members:</p>
 </div>
 <div class="dlist">
 <dl>
 <dt class="hdlist1">Convert</dt>
 <dd>
-<p>This method will be called from your <code>Binding</code> when a new value is provided by the <code>Property</code> you bind to. For details about the parameters and return value, see the <a href="http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IValueConverter/E7851E09">[API Reference]</a>.</p>
+<p>This method will be called from your <code>Binding</code> when a new value is provided by the <code>Property</code> you bind to. For details about the parameters and return value, see the <a href="https://docs.avaloniaui.net/api/avalonia/data/converters/ivalueconverter">[API Reference]</a>.</p>
 </dd>
 <dt class="hdlist1">ConvertBack</dt>
 <dd>
-<p>This method will be called from your <code>Binding</code> when a new value is provided by the user interface and will set the bound <code>Property</code> in your <code>ViewModel</code>. For details about the parameters and return value, see the <a href="http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IValueConverter/6880ABBD">[API Reference]</a>.</p>
+<p>This method will be called from your <code>Binding</code> when a new value is provided by the user interface and will set the bound <code>Property</code> in your <code>ViewModel</code>. For details about the parameters and return value, see the <a href="https://docs.avaloniaui.net/api/avalonia/data/converters/ivalueconverter">[API Reference]</a>.</p>
 </dd>
 </dl>
 </div>
@@ -2118,7 +2118,7 @@ pre.rouge .gs {
 <i class="fa icon-warning" title="Warning"></i>
 </td>
 <td class="content">
-You should not throw exceptions inside your converter. If the value is not convertible, return a <a href="http://reference.avaloniaui.net/api/Avalonia.Data/BindingNotification/">[<code>BindingNotification</code>]</a> in an error state or <a href="http://reference.avaloniaui.net/api/Avalonia.Data/BindingOperations/788823DA">[<code>BindingOperations.DoNothing</code>]</a> if your converter should just not do anything.
+You should not throw exceptions inside your converter. If the value is not convertible, return a <a href="https://docs.avaloniaui.net/api/avalonia/data/bindingnotification">[<code>BindingNotification</code>]</a> in an error state or <a href="https://docs.avaloniaui.net/api/avalonia/data/bindingoperations">[<code>BindingOperations.DoNothing</code>]</a> if your converter should just not do anything.
 </td>
 </tr>
 </table>
@@ -2130,7 +2130,7 @@ You should not throw exceptions inside your converter. If the value is not conve
 <i class="fa icon-tip" title="Tip"></i>
 </td>
 <td class="content">
-If you don&#8217;t want to support <code>Convert</code> or <code>ConvertBack</code>, you can simply return <a href="http://reference.avaloniaui.net/api/Avalonia.Data/BindingOperations/788823DA">[<code>BindingOperations.DoNothing</code>]</a>. This will prevent the <code>Binding</code> from updating.
+If you don&#8217;t want to support <code>Convert</code> or <code>ConvertBack</code>, you can simply return <a href="https://docs.avaloniaui.net/api/avalonia/data/bindingoperations">[<code>BindingOperations.DoNothing</code>]</a>. This will prevent the <code>Binding</code> from updating.
 </td>
 </tr>
 </table>
@@ -2139,13 +2139,13 @@ If you don&#8217;t want to support <code>Convert</code> or <code>ConvertBack</co
 <div class="sect2">
 <h3 id="_imultivalueconverter">IMultiValueConverter</h3>
 <div class="paragraph">
-<p>If your class implements <a href="http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IMultiValueConverter/">[<code>IMultiValueConverter</code>]</a>, it can be used to convert an array of values provided by a <code>MultiBinding</code> into any <code>object</code>. The interface implements the following member:</p>
+<p>If your class implements <a href="https://docs.avaloniaui.net/api/avalonia/data/converters/imultivalueconverter">[<code>IMultiValueConverter</code>]</a>, it can be used to convert an array of values provided by a <code>MultiBinding</code> into any <code>object</code>. The interface implements the following member:</p>
 </div>
 <div class="dlist">
 <dl>
 <dt class="hdlist1">Convert</dt>
 <dd>
-<p>This method will be called from your <code>Binding</code> when a new value is provided by the <code>Property</code> you bind to. For details about the parameters and return value, see the <a href="http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IMultiValueConverter/38695B84">[API Reference]</a>.</p>
+<p>This method will be called from your <code>Binding</code> when a new value is provided by the <code>Property</code> you bind to. For details about the parameters and return value, see the <a href="https://docs.avaloniaui.net/api/avalonia/data/converters/imultivalueconverter">[API Reference]</a>.</p>
 </dd>
 </dl>
 </div>
@@ -2156,7 +2156,7 @@ If you don&#8217;t want to support <code>Convert</code> or <code>ConvertBack</co
 <i class="fa icon-warning" title="Warning"></i>
 </td>
 <td class="content">
-You should not throw exceptions inside your converter. If the value is not convertible, return a <a href="http://reference.avaloniaui.net/api/Avalonia.Data/BindingNotification/">[<code>BindingNotification</code>]</a> in an error state or <a href="http://reference.avaloniaui.net/api/Avalonia.Data/BindingOperations/788823DA">[<code>BindingOperations.DoNothing</code>]</a> if your converter should just not do anything.
+You should not throw exceptions inside your converter. If the value is not convertible, return a <a href="https://docs.avaloniaui.net/api/avalonia/data/bindingnotification">[<code>BindingNotification</code>]</a> in an error state or <a href="https://docs.avaloniaui.net/api/avalonia/data/bindingoperations">[<code>BindingOperations.DoNothing</code>]</a> if your converter should just not do anything.
 </td>
 </tr>
 </table>

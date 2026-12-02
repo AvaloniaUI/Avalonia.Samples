@@ -107,7 +107,7 @@ bool Match(object? data)::
 This function will return `true` if the given object derives from `ViewModelBase`. If your `ViewModels` have a different base-class, feel free to change this line to whatever you need. 
 
 Control Build(object? data)::
-This function uses https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/reflection[[`Reflection`\]] to create a new instance of the `View` representing the given `ViewModel`. First, the full name of the ViewModel is extracted, for example:
+This function uses https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/[[`Reflection`\]] to create a new instance of the `View` representing the given `ViewModel`. First, the full name of the ViewModel is extracted, for example:
 +
 `MyAppsNameSpace.ViewModels.MyViewModel`
 +

@@ -55,7 +55,7 @@ You should already have a basic knowledge of `DataTemplates`.
 
 === IDataTemplate
 
-http://reference.avaloniaui.net/api/Avalonia.Controls.Templates/IDataTemplate/[[`IDataTemplate`\]] is an interface which you can implement into your own class to be used as a `DataTemplate`. It has the following members:
+https://docs.avaloniaui.net/api/avalonia/controls/templates/idatatemplate[[`IDataTemplate`\]] is an interface which you can implement into your own class to be used as a `DataTemplate`. It has the following members:
 
 bool Match(object?)::
 Use this function to return if the given object matches to your `DataTemplate`.
@@ -121,7 +121,7 @@ NOTE: To get the array of available enum members we can use `Enum.GetValues`. Le
 
 === Step 4: Add the DataTemplateSelector
 
-Add a new directory called `DataTemplates`. Inside this directory add a new file called `ShapesTemplateSelector.cs`. This class should implement `IDataTemplate`. We will use a `Dictionary` where the `keys` are a `string` and the values are of type `IDataTemplate`. This dictionary will be decorated with the http://reference.avaloniaui.net/api/Avalonia.Metadata/ContentAttribute/[[`ContentAttribute`\]] which will make it easy to add several items in the `XAML` later. 
+Add a new directory called `DataTemplates`. Inside this directory add a new file called `ShapesTemplateSelector.cs`. This class should implement `IDataTemplate`. We will use a `Dictionary` where the `keys` are a `string` and the values are of type `IDataTemplate`. This dictionary will be decorated with the https://docs.avaloniaui.net/api/avalonia/metadata/contentattribute[[`ContentAttribute`\]] which will make it easy to add several items in the `XAML` later. 
 
 We need to implement <<IDataTemplate>> in this class. Inside the `Match`-function we will check if the provided item is inside our `Dictionary`. If that is the case can use `Build` to build the control. As the values of our `Dictionary` are `IDataTemplates` on their own, we can just call their `Build`-function and return the result. 
 
