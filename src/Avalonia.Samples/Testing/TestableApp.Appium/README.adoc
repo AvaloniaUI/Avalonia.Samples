@@ -165,7 +165,7 @@ Prerequisites:
 * Give Xcode helper the required permissions, see https://apple.stackexchange.com/questions/334008/xcode-helper-does-not-have-the-accessibility-permissions-needed-to-run-tests
 * Bundle TestableApp and install it in your system
 +
-NOTE: this part is not documented in this samples project, as it gets pretty complicated from here. For help, please visit https://docs.avaloniaui.net/docs/distribution-publishing/macos
+NOTE: this part is not documented in this samples project, as it gets pretty complicated from here. For help, please visit https://docs.avaloniaui.net/tools/parcel/packaging-for-macos
 * Make sure that DefaultAppFixture has a valid macOS app bundle ID to run
 
 Running:

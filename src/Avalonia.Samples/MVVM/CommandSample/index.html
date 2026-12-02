@@ -2094,7 +2094,7 @@ pre.rouge .gs {
 <div class="sect2">
 <h3 id="_icommand">ICommand</h3>
 <div class="paragraph">
-<p>If a class implements the <a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.input.icommand?view=net-6.0">[<code>ICommand</code>]</a> interface, it can be used to execute a <code>Method</code> in your <code>Model</code> or <code>ViewModel</code>.  Moreover, the interface allows you to easily enable or disable the <code>Control</code> (most often a <code>Button</code>), that your <code>Command</code> is bound to.</p>
+<p>If a class implements the <a href="https://learn.microsoft.com/en-us/dotnet/api/system.windows.input.icommand">[<code>ICommand</code>]</a> interface, it can be used to execute a <code>Method</code> in your <code>Model</code> or <code>ViewModel</code>.  Moreover, the interface allows you to easily enable or disable the <code>Control</code> (most often a <code>Button</code>), that your <code>Command</code> is bound to.</p>
 </div>
 <div class="paragraph">
 <p>The interface has three members:</p>
@@ -2116,7 +2116,7 @@ pre.rouge .gs {
 </dl>
 </div>
 <div class="paragraph">
-<p><em>Definitions copied from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.input.icommand?view=net-6.0" class="bare">https://docs.microsoft.com/en-us/dotnet/api/system.windows.input.icommand?view=net-6.0</a></em></p>
+<p><em>Definitions copied from <a href="https://learn.microsoft.com/en-us/dotnet/api/system.windows.input.icommand" class="bare">https://learn.microsoft.com/en-us/dotnet/api/system.windows.input.icommand</a></em></p>
 </div>
 <div class="sect3">
 <h4 id="_reactivecommand_and_relaycommand">ReactiveCommand and RelayCommand</h4>
@@ -2197,7 +2197,7 @@ Now open the file <code>ViewModels ► MainWindowViewModel.cs</code> or <code>Ma
 </div>
 </div>
 <div class="paragraph">
-<p>We want to store a record of our conversation with HAL-9000.  We use an <a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.objectmodel.observablecollection-1?view=net-6.0"><code>[ObservableCollection]</code></a>, because this collection will notify our UI whenever a line was added or removed. In the file <code>ReactiveUiCommandsViewModel</code> add the following lines:</p>
+<p>We want to store a record of our conversation with HAL-9000.  We use an <a href="https://learn.microsoft.com/en-us/dotnet/api/system.collections.objectmodel.observablecollection-1"><code>[ObservableCollection]</code></a>, because this collection will notify our UI whenever a line was added or removed. In the file <code>ReactiveUiCommandsViewModel</code> add the following lines:</p>
 </div>
 <div class="listingblock">
 <div class="title">ReactiveUiCommandsViewModel.cs</div>
@@ -2268,7 +2268,7 @@ This is a famous line from the movie.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Last but not least we need to initialize our <code>Command</code> before we can use it. We will do this in our <a href="https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/constructors"><code>[Constructor]</code></a> as shown below. We create our Commands using <a href="https://www.reactiveui.net/documentation/handbook/commands/"><code>[ReactiveCommand.Create()]</code></a> method which will take a method or a lambda as a parameter.</p>
+<p>Last but not least we need to initialize our <code>Command</code> before we can use it. We will do this in our <a href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/constructors"><code>[Constructor]</code></a> as shown below. We create our Commands using <a href="https://www.reactiveui.net/documentation/handbook/commands/"><code>[ReactiveCommand.Create()]</code></a> method which will take a method or a lambda as a parameter.</p>
 </div>
 <div class="listingblock">
 <div class="title">ReactiveUiCommandsViewModel.cs</div>
@@ -2319,13 +2319,13 @@ This is a famous line from the movie.</p>
 <i class="fa icon-tip" title="Tip"></i>
 </td>
 <td class="content">
-We use string interpolation in the above method. If you want to learn more about it visit <a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated">[Microsoft Docs]</a>.
+We use string interpolation in the above method. If you want to learn more about it visit <a href="https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated">[Microsoft Docs]</a>.
 </td>
 </tr>
 </table>
 </div>
 <div class="paragraph">
-<p>Again we have to initialize our command in the constructor. We will first create an <a href="https://docs.microsoft.com/en-us/dotnet/api/system.iobservable-1?view=net-6.0">[<code>Observable</code>]</a> using <code>ReactiveUI&#8217;s</code> <a href="https://www.reactiveui.net/documentation/handbook/when-any/#watching-single-property">[<code>WhenAnyValue</code>]</a> which will listen to <code>RobotName</code>. The <code>Observable</code> will automatically enable our <code>Command</code> whenever <code>RobotName</code> is not null or empty and disable the <code>Command</code> whenever <code>RobotName</code> is <code>null</code> or empty. Add the following lines to our constructor:</p>
+<p>Again we have to initialize our command in the constructor. We will first create an <a href="https://learn.microsoft.com/en-us/dotnet/api/system.iobservable-1">[<code>Observable</code>]</a> using <code>ReactiveUI&#8217;s</code> <a href="https://www.reactiveui.net/documentation/handbook/when-any/#watching-single-property">[<code>WhenAnyValue</code>]</a> which will listen to <code>RobotName</code>. The <code>Observable</code> will automatically enable our <code>Command</code> whenever <code>RobotName</code> is not null or empty and disable the <code>Command</code> whenever <code>RobotName</code> is <code>null</code> or empty. Add the following lines to our constructor:</p>
 </div>
 <div class="listingblock">
 <div class="title">ReactiveUiCommandsViewModel.cs</div>
@@ -2359,7 +2359,7 @@ This time we used <code>ReactiveCommand.Create&lt;string?&gt;</code>. the part b
 <h3 id="_step_5_create_open_the_pod_bay_sequence_async_command">Step 5: Create "Open the Pod Bay sequence" - Async Command</h3>
 <div class="paragraph">
 <p>Many operations have multiple steps, and we want to keep the user interface responsive while
-we wait for the sequence of operations to complete. One way to do this in <code>C#</code> is to use <a href="https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/">[<code>async / await</code>]</a> in combination with <a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-6.0">[<code>Tasks</code>]</a> to run things in the background while not blocking the UI.</p>
+we wait for the sequence of operations to complete. One way to do this in <code>C#</code> is to use <a href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/">[<code>async / await</code>]</a> in combination with <a href="https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task">[<code>Tasks</code>]</a> to run things in the background while not blocking the UI.</p>
 </div>
 <div class="paragraph">
 <p>Let&#8217;s add the <code>Command</code> and the <code>Task</code> to our <code>ViewModel</code>:</p>
@@ -2565,11 +2565,11 @@ When you execute this command, notice that the <code>Button</code> is disabled u
 <div class="listingblock">
 <div class="title">MainWindow.axaml</div>
 <div class="content">
-<pre class="rouge highlight"><code data-lang="xml"><span class="nt">&lt;TabControl&gt;</span>
-	<span class="nt">&lt;TabItem</span> <span class="na">Header=</span><span class="s">"ReactiveUI"</span><span class="nt">&gt;</span>
+<pre class="rouge highlight"><code data-lang="xml"><span class="nt">&lt;TabbedPage&gt;</span>
+	<span class="nt">&lt;ContentPage</span> <span class="na">Header=</span><span class="s">"ReactiveUI"</span><span class="nt">&gt;</span>
 		<span class="nt">&lt;views:ReactiveUiCommandsSampleView</span> <span class="na">DataContext=</span><span class="s">"{Binding ReactiveUiCommandsViewModel}"</span> <span class="nt">/&gt;</span>
-	<span class="nt">&lt;/TabItem&gt;</span>
-<span class="nt">&lt;/TabControl&gt;</span></code></pre>
+	<span class="nt">&lt;/ContentPage&gt;</span>
+<span class="nt">&lt;/TabbedPage&gt;</span></code></pre>
 </div>
 </div>
 </div>
@@ -2652,7 +2652,7 @@ We want to use source generators here. To make this work, our class must be mark
 </div>
 </div>
 <div class="paragraph">
-<p>We want to store a record of our conversation with HAL-9000.  We use an <a href="https://docs.microsoft.com/en-us/dotnet/api/system.collections.objectmodel.observablecollection-1?view=net-6.0"><code>[ObservableCollection]</code></a>, because this collection will notify out UI whenever a line was added or removed. In the file <code>CommunityToolkitCommandsViewModel</code> add the following lines:</p>
+<p>We want to store a record of our conversation with HAL-9000.  We use an <a href="https://learn.microsoft.com/en-us/dotnet/api/system.collections.objectmodel.observablecollection-1"><code>[ObservableCollection]</code></a>, because this collection will notify out UI whenever a line was added or removed. In the file <code>CommunityToolkitCommandsViewModel</code> add the following lines:</p>
 </div>
 <div class="listingblock">
 <div class="title">CommunityToolkitCommandsViewModel.cs</div>
@@ -2773,7 +2773,7 @@ Even though you don’t write this property yourself, you can bind to it directl
 <h3 id="_step_4_create_open_the_pod_bay_sequence_async_command">Step 4: Create "Open the Pod Bay sequence" - Async Command</h3>
 <div class="paragraph">
 <p>Many operations have multiple steps and we want to keep the user interface responsive while
-we wait for sequence of operations to complete. One way to do this in <code>C#</code> is to use <a href="https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/">[<code>async / await</code>]</a> in combination with <a href="https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-6.0">[<code>Tasks</code>]</a> to run things in the background while not blocking the UI.</p>
+we wait for sequence of operations to complete. One way to do this in <code>C#</code> is to use <a href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/async/">[<code>async / await</code>]</a> in combination with <a href="https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task">[<code>Tasks</code>]</a> to run things in the background while not blocking the UI.</p>
 </div>
 <div class="paragraph">
 <p>Let&#8217;s add the <code>Command</code> and the <code>Task</code> to our <code>ViewModel</code>:</p>
@@ -2852,14 +2852,14 @@ When you execute this command, notice that the <code>Button</code> is disabled u
 <div class="listingblock">
 <div class="title">MainWindow.axaml</div>
 <div class="content">
-<pre class="rouge highlight"><code data-lang="xml"><span class="nt">&lt;TabControl&gt;</span>
-	<span class="nt">&lt;TabItem</span> <span class="na">Header=</span><span class="s">"ReactiveUI"</span><span class="nt">&gt;</span>
+<pre class="rouge highlight"><code data-lang="xml"><span class="nt">&lt;TabbedPage&gt;</span>
+	<span class="nt">&lt;ContentPage</span> <span class="na">Header=</span><span class="s">"ReactiveUI"</span><span class="nt">&gt;</span>
 		<span class="nt">&lt;views:ReactiveUiCommandsSampleView</span> <span class="na">DataContext=</span><span class="s">"{Binding ReactiveUiCommandsViewModel}"</span> <span class="nt">/&gt;</span>
-	<span class="nt">&lt;/TabItem&gt;</span>
-    <span class="nt">&lt;TabItem</span> <span class="na">Header=</span><span class="s">"CommunityToolkit-MVVM"</span><span class="nt">&gt;</span>
+	<span class="nt">&lt;/ContentPage&gt;</span>
+    <span class="nt">&lt;ContentPage</span> <span class="na">Header=</span><span class="s">"CommunityToolkit-MVVM"</span><span class="nt">&gt;</span>
         <span class="nt">&lt;views:CommunityToolkitCommandsSampleView</span> <span class="na">DataContext=</span><span class="s">"{Binding CommunityToolkitCommandsViewModel}"</span> <span class="nt">/&gt;</span>
-    <span class="nt">&lt;/TabItem&gt;</span>
-<span class="nt">&lt;/TabControl&gt;</span></code></pre>
+    <span class="nt">&lt;/ContentPage&gt;</span>
+<span class="nt">&lt;/TabbedPage&gt;</span></code></pre>
 </div>
 </div>
 </div>
@@ -2888,7 +2888,7 @@ When you execute this command, notice that the <code>Button</code> is disabled u
 <p><a href="https://prismlibrary.com/docs/commands/commanding">[DelegateCommand]</a> from <code>Prism Library</code></p>
 </li>
 <li>
-<p><a href="https://docs.avaloniaui.net/docs/guides/data-binding/how-to-bind-to-a-command-without-reactiveui">[Avalonia can bind to methods]</a></p>
+<p><a href="https://docs.avaloniaui.net/docs/data-binding/binding-to-commands">[Avalonia can bind to methods]</a></p>
 </li>
 </ul>
 </div>
@@ -2897,7 +2897,7 @@ When you execute this command, notice that the <code>Button</code> is disabled u
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-05-11 20:39:52 UTC
+Last updated 2026-12-01 22:54:02 +0100
 </div>
 </div>
 </body>

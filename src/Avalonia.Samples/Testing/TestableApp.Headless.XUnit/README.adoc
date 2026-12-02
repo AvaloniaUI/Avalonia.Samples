@@ -186,4 +186,4 @@ While setting text directly is the easiest way, it doesn't really simulate how t
 
 While this sample was pretty simple, a Headless platform provides more features such as taking a screenshot of the control, so it can be compared with expected, or having input extension methods.
 
-For more information, please visit the detailed documentation page: https://docs.avaloniaui.net/docs/concepts/headless/
+For more information, please visit the detailed documentation page: https://docs.avaloniaui.net/docs/testing/setting-up-the-headless-platform

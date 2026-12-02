@@ -2097,17 +2097,17 @@ pre.rouge .gs {
 <div class="sect2">
 <h3 id="_ivalueconverter">IValueConverter</h3>
 <div class="paragraph">
-<p>If your class implements <a href="http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IValueConverter/">[<code>IValueConverter</code>]</a>, it can be used to convert a value provided by a <code>Binding</code> into any other <code>object</code>. The interface implements the following members:</p>
+<p>If your class implements <a href="https://docs.avaloniaui.net/api/avalonia/data/converters/ivalueconverter">[<code>IValueConverter</code>]</a>, it can be used to convert a value provided by a <code>Binding</code> into any other <code>object</code>. The interface implements the following members:</p>
 </div>
 <div class="dlist">
 <dl>
 <dt class="hdlist1">Convert</dt>
 <dd>
-<p>This method will be called from your <code>Binding</code> when a new value is provided by the <code>Property</code> you bind to. For details about the parameters and return value, see the <a href="http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IValueConverter/E7851E09">[API Reference]</a>.</p>
+<p>This method will be called from your <code>Binding</code> when a new value is provided by the <code>Property</code> you bind to. For details about the parameters and return value, see the <a href="https://docs.avaloniaui.net/api/avalonia/data/converters/ivalueconverter">[API Reference]</a>.</p>
 </dd>
 <dt class="hdlist1">ConvertBack</dt>
 <dd>
-<p>This method will be called from your <code>Binding</code> when a new value is provided by the user interface and will set the bound <code>Property</code> in your <code>ViewModel</code>. For details about the parameters and return value, see the <a href="http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IValueConverter/6880ABBD">[API Reference]</a>.</p>
+<p>This method will be called from your <code>Binding</code> when a new value is provided by the user interface and will set the bound <code>Property</code> in your <code>ViewModel</code>. For details about the parameters and return value, see the <a href="https://docs.avaloniaui.net/api/avalonia/data/converters/ivalueconverter">[API Reference]</a>.</p>
 </dd>
 </dl>
 </div>
@@ -2118,7 +2118,7 @@ pre.rouge .gs {
 <i class="fa icon-warning" title="Warning"></i>
 </td>
 <td class="content">
-You should not throw exceptions inside your converter. If the value is not convertible, return a <a href="http://reference.avaloniaui.net/api/Avalonia.Data/BindingNotification/">[<code>BindingNotification</code>]</a> in an error state or <a href="http://reference.avaloniaui.net/api/Avalonia.Data/BindingOperations/788823DA">[<code>BindingOperations.DoNothing</code>]</a> if your converter should just not do anything.
+You should not throw exceptions inside your converter. If the value is not convertible, return a <a href="https://docs.avaloniaui.net/api/avalonia/data/bindingnotification">[<code>BindingNotification</code>]</a> in an error state or <a href="https://docs.avaloniaui.net/api/avalonia/data/bindingoperations">[<code>BindingOperations.DoNothing</code>]</a> if your converter should just not do anything.
 </td>
 </tr>
 </table>
@@ -2130,7 +2130,7 @@ You should not throw exceptions inside your converter. If the value is not conve
 <i class="fa icon-tip" title="Tip"></i>
 </td>
 <td class="content">
-If you don&#8217;t want to support <code>Convert</code> or <code>ConvertBack</code>, you can simply return <a href="http://reference.avaloniaui.net/api/Avalonia.Data/BindingOperations/788823DA">[<code>BindingOperations.DoNothing</code>]</a>. This will prevent the <code>Binding</code> from updating.
+If you don&#8217;t want to support <code>Convert</code> or <code>ConvertBack</code>, you can simply return <a href="https://docs.avaloniaui.net/api/avalonia/data/bindingoperations">[<code>BindingOperations.DoNothing</code>]</a>. This will prevent the <code>Binding</code> from updating.
 </td>
 </tr>
 </table>
@@ -2139,13 +2139,13 @@ If you don&#8217;t want to support <code>Convert</code> or <code>ConvertBack</co
 <div class="sect2">
 <h3 id="_imultivalueconverter">IMultiValueConverter</h3>
 <div class="paragraph">
-<p>If your class implements <a href="http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IMultiValueConverter/">[<code>IMultiValueConverter</code>]</a>, it can be used to convert an array of values provided by a <code>MultiBinding</code> into any <code>object</code>. The interface implements the following member:</p>
+<p>If your class implements <a href="https://docs.avaloniaui.net/api/avalonia/data/converters/imultivalueconverter">[<code>IMultiValueConverter</code>]</a>, it can be used to convert an array of values provided by a <code>MultiBinding</code> into any <code>object</code>. The interface implements the following member:</p>
 </div>
 <div class="dlist">
 <dl>
 <dt class="hdlist1">Convert</dt>
 <dd>
-<p>This method will be called from your <code>Binding</code> when a new value is provided by the <code>Property</code> you bind to. For details about the parameters and return value, see the <a href="http://reference.avaloniaui.net/api/Avalonia.Data.Converters/IMultiValueConverter/38695B84">[API Reference]</a>.</p>
+<p>This method will be called from your <code>Binding</code> when a new value is provided by the <code>Property</code> you bind to. For details about the parameters and return value, see the <a href="https://docs.avaloniaui.net/api/avalonia/data/converters/imultivalueconverter">[API Reference]</a>.</p>
 </dd>
 </dl>
 </div>
@@ -2156,7 +2156,7 @@ If you don&#8217;t want to support <code>Convert</code> or <code>ConvertBack</co
 <i class="fa icon-warning" title="Warning"></i>
 </td>
 <td class="content">
-You should not throw exceptions inside your converter. If the value is not convertible, return a <a href="http://reference.avaloniaui.net/api/Avalonia.Data/BindingNotification/">[<code>BindingNotification</code>]</a> in an error state or <a href="http://reference.avaloniaui.net/api/Avalonia.Data/BindingOperations/788823DA">[<code>BindingOperations.DoNothing</code>]</a> if your converter should just not do anything.
+You should not throw exceptions inside your converter. If the value is not convertible, return a <a href="https://docs.avaloniaui.net/api/avalonia/data/bindingnotification">[<code>BindingNotification</code>]</a> in an error state or <a href="https://docs.avaloniaui.net/api/avalonia/data/bindingoperations">[<code>BindingOperations.DoNothing</code>]</a> if your converter should just not do anything.
 </td>
 </tr>
 </table>
@@ -2268,7 +2268,7 @@ The <code>NumericUpDown</code> control works best with <code>decimal</code> valu
 <div class="sect2">
 <h3 id="_step_3_set_up_the_view">Step 3: Set up the View</h3>
 <div class="paragraph">
-<p>First we need to create a new instance of our <code>MathAddConverter</code> and the <code>ConverterParameter</code> as a <a href="https://docs.avaloniaui.net/docs/styling/resources">[<code>Resource</code>]</a> which can be used later. We do this inside <code>Window.Resources</code>, but it can be done also in <code>App.axaml</code> or in any other <code>Resources</code>-section.</p>
+<p>First we need to create a new instance of our <code>MathAddConverter</code> and the <code>ConverterParameter</code> as a <a href="https://docs.avaloniaui.net/docs/app-development/resource-dictionary">[<code>Resource</code>]</a> which can be used later. We do this inside <code>Window.Resources</code>, but it can be done also in <code>App.axaml</code> or in any other <code>Resources</code>-section.</p>
 </div>
 <div class="admonitionblock note">
 <table>
@@ -2306,7 +2306,7 @@ Each Resource must have a unique key defined by <code>x:Key</code>
 </div>
 </div>
 <div class="paragraph">
-<p>Now we can add two <a href="https://docs.avaloniaui.net/docs/reference/controls/numericupdown">[<code>NumericUpDown</code>]</a>-controls to our UI. Both will bind to <code>Number1</code> while the second one will use our <code>Converter</code> to calculate the sum of <code>Number1</code> and the <code>ConverterParameter</code> defined in <code>Resources</code>.</p>
+<p>Now we can add two <a href="https://docs.avaloniaui.net/controls/input/selectors/numericupdown">[<code>NumericUpDown</code>]</a>-controls to our UI. Both will bind to <code>Number1</code> while the second one will use our <code>Converter</code> to calculate the sum of <code>Number1</code> and the <code>ConverterParameter</code> defined in <code>Resources</code>.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -2545,7 +2545,7 @@ The order of the <code>values</code> provided may be important like shown in our
 <i class="fa icon-tip" title="Tip"></i>
 </td>
 <td class="content">
-The <code>??</code> in <code>C#</code> can be used to define a default value, if the value provided is <code>null</code>. See <a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/null-coalescing-operator">[Microsoft Docs]</a>
+The <code>??</code> in <code>C#</code> can be used to define a default value, if the value provided is <code>null</code>. See <a href="https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/null-coalescing-operator">[Microsoft Docs]</a>
 </td>
 </tr>
 </table>
@@ -2576,7 +2576,7 @@ The <code>??</code> in <code>C#</code> can be used to define a default value, if
 </div>
 </div>
 <div class="paragraph">
-<p>Our view will consist of one <a href="https://docs.avaloniaui.net/docs/reference/controls/combobox">[<code>ComboBox</code>]</a> and two <code>NumericUpDown</code>-controls. In the <code>ComboBox</code> the user can select one of the available operators.</p>
+<p>Our view will consist of one <a href="https://docs.avaloniaui.net/controls/input/selectors/combobox">[<code>ComboBox</code>]</a> and two <code>NumericUpDown</code>-controls. In the <code>ComboBox</code> the user can select one of the available operators.</p>
 </div>
 <div class="paragraph">
 <p>The result will be shown in another <code>NumericUpDown</code>-control, which is read-only. As we cannot convert back, a user input is not allowed here. As you can see we use a <code>MultiBinding</code> with three nested <code>Bindings</code>:</p>
@@ -2623,7 +2623,7 @@ The <code>??</code> in <code>C#</code> can be used to define a default value, if
 <i class="fa icon-warning" title="Warning"></i>
 </td>
 <td class="content">
-Input-controls have <code>Properties</code> that binds <code>TwoWay</code> by default, like <code>TextBox.Text</code> or <code>NumericUpDown.Value</code>. If you require a <code>OneWay-Binding</code>, you must set the <a href="https://docs.avaloniaui.net/docs/data-binding/bindings#binding-modes">[<code>BindingMode</code>]</a> to <code>OneWay</code> on your own. Otherwise your App will fail when trying to update the <code>Binding</code>.
+Input-controls have <code>Properties</code> that binds <code>TwoWay</code> by default, like <code>TextBox.Text</code> or <code>NumericUpDown.Value</code>. If you require a <code>OneWay-Binding</code>, you must set the <a href="https://docs.avaloniaui.net/docs/data-binding/introduction-to-data-binding#binding-modes">[<code>BindingMode</code>]</a> to <code>OneWay</code> on your own. Otherwise your App will fail when trying to update the <code>Binding</code>.
 </td>
 </tr>
 </table>
@@ -2768,7 +2768,7 @@ We use a binding to an ancestor using the <code>$parent</code>-syntax in this sa
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-05-11 20:39:52 UTC
+Last updated 2026-12-01 22:51:58 +0100
 </div>
 </div>
 </body>

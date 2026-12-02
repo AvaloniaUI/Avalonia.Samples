@@ -53,7 +53,7 @@ In this sample we assume that you are familiar with Avalonia, the `MVVM`-pattern
 
 - xref:../../../../README.adoc#_mvvm_samples[[MVVM-Basics\]]
 - xref:../../CustomControls/RatingControlSample/README.adoc[[RatingControlSample\]]
-- https://docs.avaloniaui.net/docs/guides/custom-controls/[[Avalonia-Documentation\]]
+- https://docs.avaloniaui.net/docs/custom-controls[[Avalonia-Documentation\]]
 
 === When to Render on your own
 
@@ -62,7 +62,7 @@ There may be some special cases where a `TemplatedControl`, `ContentControl` or 
 * If you need to display complex geometry
 * If you have many objects to render which otherwise adds a huge layout-overhead
 * If you need to control each render step
-* if you want to use special things otherwise not available, such as https://learn.microsoft.com/en-us/dotnet/api/skiasharp?view=skiasharp-2.88[[custom SkiaSharp-drawings\]]
+* if you want to use special things otherwise not available, such as https://learn.microsoft.com/en-us/dotnet/api/skiasharp[[custom SkiaSharp-drawings\]]
 
 === Defining the game concept
 
@@ -275,7 +275,7 @@ Here is the final class: xref:ViewModels/SnowflakeGameViewModel.cs[]
 
 Now it's time to add the needed `Control` to render our game. Therefore, we add a new folder `Controls` and inside we add a new class `SnowflakesControl.cs`. This class must inherit `Control`. 
 
-The control needs some https://docs.avaloniaui.net/docs/guides/custom-controls/how-to-create-advanced-custom-controls[[AvaloniaProperties\]] to allow us to bind to it.
+The control needs some https://docs.avaloniaui.net/docs/custom-controls[[AvaloniaProperties\]] to allow us to bind to it.
 
 .Public bindable properties of the SnowflakesControl-class
 
@@ -500,7 +500,7 @@ Here is the final class xref:Views/MainView.axaml[]
 
 === Bonus 1: Implement a custom draw operation
 
-If the provided render operations are not enough, you can create a new class which implements `ICustomDrawOperation`. In this sample we want to display the user score with a nice glow effect using the https://learn.microsoft.com/en-us/dotnet/api/skiasharp?view=skiasharp-3.119[[`SkiaSharp-API`\]].
+If the provided render operations are not enough, you can create a new class which implements `ICustomDrawOperation`. In this sample we want to display the user score with a nice glow effect using the https://learn.microsoft.com/en-us/dotnet/api/skiasharp[[`SkiaSharp-API`\]].
 
 The interface requires the following members to be implemented:
 
@@ -570,7 +570,7 @@ public void Render(ImmediateDrawingContext context)
     }
     
     // Otherwise use SkiaSharp to render the text and apply some glow-effect.
-    // Find the SkiaSharp-API here: https://learn.microsoft.com/en-us/dotnet/api/skiasharp?view=skiasharp-3.119
+    // Find the SkiaSharp-API here: https://learn.microsoft.com/en-us/dotnet/api/skiasharp
     else
     {
         using var lease = leaseFeature.Lease();
@@ -708,7 +708,7 @@ image::_docs/final_run.png[]
 == Related 
 
 * xref:../../../../README.adoc#_drawing_samples[Samples.DrawingSamples]
-* link:https://github.com/AvaloniaUI/Avalonia/tree/master/samples/RenderDemo[Avalonia.RenderDemo]
+* link:https://github.com/AvaloniaUI/Avalonia/tree/main/samples/RenderDemo[Avalonia.RenderDemo]
 
 
 // --------------- Ascii-Doc Cheat-Sheet ------------------

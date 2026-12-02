@@ -2091,7 +2091,7 @@ pre.rouge .gs {
 <div class="sect2">
 <h3 id="_prepare_your_ide">Prepare your IDE</h3>
 <div class="paragraph">
-<p>Please make sure you have set up your IDE according to the <a href="https://docs.avaloniaui.net/docs/get-started/set-up-an-editor" target="_blank" rel="noopener">[docs]</a>. Moreover, you should have read the <a href="https://docs.avaloniaui.net/docs/welcome" target="_blank" rel="noopener">[Getting Started guide]</a>.</p>
+<p>Please make sure you have set up your IDE according to the <a href="https://docs.avaloniaui.net/docs/get-started" target="_blank" rel="noopener">[docs]</a>. Moreover, you should have read the <a href="https://docs.avaloniaui.net/docs/welcome" target="_blank" rel="noopener">[Getting Started guide]</a>.</p>
 </div>
 </div>
 <div class="sect2">
@@ -2125,7 +2125,7 @@ pre.rouge .gs {
 <div class="ulist">
 <ul>
 <li>
-<p><a href="https://docs.avaloniaui.net/docs/concepts/the-mvvm-pattern/" target="_blank" rel="noopener">[Avalonia Docs]</a></p>
+<p><a href="https://docs.avaloniaui.net/docs/fundamentals/the-mvvm-pattern" target="_blank" rel="noopener">[Avalonia Docs]</a></p>
 </li>
 <li>
 <p><a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel" target="_blank" rel="noopener">[Wikipedia]</a></p>
@@ -2144,22 +2144,22 @@ pre.rouge .gs {
 <div class="ulist">
 <ul>
 <li>
-<p>More on Interfaces: <a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/interface" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
+<p>More on Interfaces: <a href="https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/interface" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
 </li>
 <li>
-<p>More on Classes: <a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/class" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
+<p>More on Classes: <a href="https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/class" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
 </li>
 <li>
-<p>More on Members: <a href="https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/members" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
+<p>More on Members: <a href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/members" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
 </li>
 <li>
-<p>More on Methods: <a href="https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/methods" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
+<p>More on Methods: <a href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/methods" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
 </li>
 <li>
-<p>More on Fields: <a href="https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/fields" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
+<p>More on Fields: <a href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/fields" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
 </li>
 <li>
-<p>More on Properties: <a href="https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
+<p>More on Properties: <a href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
 </li>
 </ul>
 </div>
@@ -2170,16 +2170,16 @@ pre.rouge .gs {
 <p>Our <code>View</code> needs a way to know when a <code>Property</code> has changed and that the <code>View</code> should update itself. To achieve this there is an <code>Interface</code> called <code>INotifyPropertyChanged</code> which implements the event <code>PropertyChanged</code>. If our <code>ViewModel</code> implements this interface, we can send update notifications to our <code>View</code> or any other class listening to that event.</p>
 </div>
 <div class="paragraph">
-<p>More: <a href="https://docs.microsoft.com/en-US/dotnet/api/system.componentmodel.inotifypropertychanged?view=net-6.0" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
+<p>More: <a href="https://learn.microsoft.com/en-US/dotnet/api/system.componentmodel.inotifypropertychanged" target="_blank" rel="noopener">[Microsoft Docs]</a></p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_bindings">Bindings</h3>
 <div class="paragraph">
-<p>Avalonia uses <code>Controls</code> to represent functional components of a GUI Layout.  Example <code>Controls</code> include <a href="https://docs.avaloniaui.net/docs/reference/controls/scrollbar">[<code>ScrollBar</code>]</a>, <a href="https://docs.avaloniaui.net/docs/reference/controls/buttons/button" target="_blank" rel="noopener">[<code>Button</code>]</a>, and <a href="https://docs.avaloniaui.net/docs/reference/controls/detailed-reference/textbox" target="_blank" rel="noopener">[<code>TextBox</code>]</a>. <code>Properties</code> (like the <code>Text</code>-property of a <code>TextBox</code>) describe and allow interaction with the <code>Controls</code>.</p>
+<p>Avalonia uses <code>Controls</code> to represent functional components of a GUI Layout.  Example <code>Controls</code> include <a href="https://docs.avaloniaui.net/controls/primitives/scrollbar">[<code>ScrollBar</code>]</a>, <a href="https://docs.avaloniaui.net/controls/input/buttons/button" target="_blank" rel="noopener">[<code>Button</code>]</a>, and <a href="https://docs.avaloniaui.net/controls/input/text-input/textbox" target="_blank" rel="noopener">[<code>TextBox</code>]</a>. <code>Properties</code> (like the <code>Text</code>-property of a <code>TextBox</code>) describe and allow interaction with the <code>Controls</code>.</p>
 </div>
 <div class="paragraph">
-<p>We need a way to connect the <code>Properties</code> of our controls with the <code>Properties</code> in our <code>ViewModel</code>. Luckily, we have  <a href="https://docs.avaloniaui.net/docs/basics/data/data-binding/" target="_blank" rel="noopener">[<code>Bindings</code>]</a> which will do this for us. The <code>Binding</code> will update the <code>View</code> whenever the <code>ViewModel</code> reports changes and will also update the <code>ViewModel</code> whenever the user interacts with the <code>View</code>.</p>
+<p>We need a way to connect the <code>Properties</code> of our controls with the <code>Properties</code> in our <code>ViewModel</code>. Luckily, we have  <a href="https://docs.avaloniaui.net/docs/data-binding/introduction-to-data-binding" target="_blank" rel="noopener">[<code>Bindings</code>]</a> which will do this for us. The <code>Binding</code> will update the <code>View</code> whenever the <code>ViewModel</code> reports changes and will also update the <code>ViewModel</code> whenever the user interacts with the <code>View</code>.</p>
 </div>
 </div>
 <div class="sect2">
@@ -2323,7 +2323,7 @@ cd BasicMvvmSample</code></pre>
 <div class="sect2">
 <h3 id="_step_3_add_simpleviewmodel_to_mainwindowviewmodel">Step 3: Add SimpleViewModel to MainWindowViewModel</h3>
 <div class="paragraph">
-<p>Remember that the <code>View</code> implements the User Interface. Our view will only consist of one [<a href="https://docs.avaloniaui.net/docs/concepts/toplevel" target="_blank" rel="noopener"><code>Window</code></a>] called <code>MainWindow</code>. Its [<a href="https://docs.avaloniaui.net/docs/basics/data/data-binding/data-context" target="_blank" rel="noopener"><code>DataContext</code></a>], which describes the default location where controls should look values when binding, is the class <code>MainWindowViewModel</code> which was already added by the template when we first created our project. We will just add an instance of our <code>SimpleViewModel</code> to it. Add the following code to the <code>MainWindowViewModel</code> class in <code>MainWindowViewModel.cs</code>.</p>
+<p>Remember that the <code>View</code> implements the User Interface. Our view will only consist of one [<a href="https://docs.avaloniaui.net/docs/fundamentals/top-level" target="_blank" rel="noopener"><code>Window</code></a>] called <code>MainWindow</code>. Its [<a href="https://docs.avaloniaui.net/docs/data-binding/data-context" target="_blank" rel="noopener"><code>DataContext</code></a>], which describes the default location where controls should look values when binding, is the class <code>MainWindowViewModel</code> which was already added by the template when we first created our project. We will just add an instance of our <code>SimpleViewModel</code> to it. Add the following code to the <code>MainWindowViewModel</code> class in <code>MainWindowViewModel.cs</code>.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -2344,7 +2344,7 @@ cd BasicMvvmSample</code></pre>
 <div class="sect2">
 <h3 id="_step_4_setup_the_view">Step 4: Setup the View</h3>
 <div class="paragraph">
-<p>Now we can start with the UI layout. Our View will be written in [<a href="https://docs.avaloniaui.net/docs/basics/user-interface/introduction-to-xaml" target="_blank" rel="noopener"><code>XAML</code></a>] which is an XML-based markup language that is used by many UI frameworks. The code modifications shown below will be applied to <code>MainWindow.axaml</code>.</p>
+<p>Now we can start with the UI layout. Our View will be written in [<a href="https://docs.avaloniaui.net/docs/fundamentals/avalonia-xaml" target="_blank" rel="noopener"><code>XAML</code></a>] which is an XML-based markup language that is used by many UI frameworks. The code modifications shown below will be applied to <code>MainWindow.axaml</code>.</p>
 </div>
 <div class="sect3">
 <h4 id="_setup_the_window">Setup the Window</h4>
@@ -2374,7 +2374,7 @@ cd BasicMvvmSample</code></pre>
 <i class="fa icon-note" title="Note"></i>
 </td>
 <td class="content">
-Note that the lines <code>x:CompileBindings="True"</code> and <code>x:DataType="vm:MainWindowViewModel"</code> enables [<a href="https://docs.avaloniaui.net/docs/data-binding/compiledbindings" target="_blank" rel="noopener"><code>CompiledBindings</code></a>] in our <code>Window</code>. Enabling <code>CompiledBindings</code> is completely optional but has many benefits such as better performance and a better debugging experience.
+Note that the lines <code>x:CompileBindings="True"</code> and <code>x:DataType="vm:MainWindowViewModel"</code> enables [<a href="https://docs.avaloniaui.net/docs/data-binding/compiled-bindings" target="_blank" rel="noopener"><code>CompiledBindings</code></a>] in our <code>Window</code>. Enabling <code>CompiledBindings</code> is completely optional but has many benefits such as better performance and a better debugging experience.
 </td>
 </tr>
 </table>
@@ -2383,10 +2383,10 @@ Note that the lines <code>x:CompileBindings="True"</code> and <code>x:DataType="
 <div class="sect3">
 <h4 id="_add_the_content_to_mainwindow">Add the Content to MainWindow</h4>
 <div class="paragraph">
-<p>Our <code>View</code> will be built using two [<a href="https://docs.avaloniaui.net/docs/reference/controls/detailed-reference/textbox" target="_blank" rel="noopener"><code>TextBoxes</code></a>]: one for the user to enter their name and another one to present the greeting. As a <code>Window</code> can only have one child, we need to wrap our controls in a [<a href="https://docs.avaloniaui.net/docs/layout" target="_blank" rel="noopener"><code>Panel</code></a>]. We will choose a [<a href="https://docs.avaloniaui.net/docs/reference/controls/stackpanel" target="_blank" rel="noopener"><code>StackPanel</code></a>], but you can use any other <code>Panel</code> variant to give you greater control over the layout.</p>
+<p>Our <code>View</code> will be built using two [<a href="https://docs.avaloniaui.net/controls/input/text-input/textbox" target="_blank" rel="noopener"><code>TextBoxes</code></a>]: one for the user to enter their name and another one to present the greeting. As a <code>Window</code> can only have one child, we need to wrap our controls in a [<a href="https://docs.avaloniaui.net/docs/layout" target="_blank" rel="noopener"><code>Panel</code></a>]. We will choose a [<a href="https://docs.avaloniaui.net/controls/layout/panels/stackpanel" target="_blank" rel="noopener"><code>StackPanel</code></a>], but you can use any other <code>Panel</code> variant to give you greater control over the layout.</p>
 </div>
 <div class="paragraph">
-<p>The <code>StackPanel&#8217;s `DataContext</code> will [<a href="https://docs.avaloniaui.net/docs/data-binding/bindings" target="_blank" rel="noopener">bind</a>] to our <code>SimpleViewModel</code>. As the <code>DataContext</code> is inherited from the parent control, our <code>TextBoxes</code> will have the same <code>DataContext</code>. Therefore we can just bind <code>TextBox.Text</code> to <code>Name</code> and <code>Greeting</code> respectively.  The complete <code>MainWindow.axaml</code> code is shown below:</p>
+<p>The <code>StackPanel&#8217;s `DataContext</code> will [<a href="https://docs.avaloniaui.net/docs/data-binding/introduction-to-data-binding" target="_blank" rel="noopener">bind</a>] to our <code>SimpleViewModel</code>. As the <code>DataContext</code> is inherited from the parent control, our <code>TextBoxes</code> will have the same <code>DataContext</code>. Therefore we can just bind <code>TextBox.Text</code> to <code>Name</code> and <code>Greeting</code> respectively.  The complete <code>MainWindow.axaml</code> code is shown below:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -2524,7 +2524,7 @@ Note that the lines <code>x:CompileBindings="True"</code> and <code>x:DataType="
 </div>
 </div>
 <div class="paragraph">
-<p>To explain the above code in short: <code>WhenAnyValue</code> will listen to changes of the property specified in the [<a href="https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions" target="_blank" rel="noopener">lambda</a>]. In <code>Subscribe</code> we define what should happen if the value has changed. In our case, we want to <code>RaisePropertyChanged</code> for <code>Greeting</code>.</p>
+<p>To explain the above code in short: <code>WhenAnyValue</code> will listen to changes of the property specified in the [<a href="https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions" target="_blank" rel="noopener">lambda</a>]. In <code>Subscribe</code> we define what should happen if the value has changed. In our case, we want to <code>RaisePropertyChanged</code> for <code>Greeting</code>.</p>
 </div>
 </div>
 <div class="sect2">
@@ -2542,7 +2542,7 @@ Note that the lines <code>x:CompileBindings="True"</code> and <code>x:DataType="
 <div class="sect2">
 <h3 id="_step_4_modify_the_view">Step 4: Modify the View</h3>
 <div class="paragraph">
-<p>We can use both <code>ViewModels</code> side by side. To demonstrate this, we will wrap both <code>Views</code> in a <code>TabControl</code>. As our properties have the same names, we can just copy &amp; paste the view we have and modify the <code>DataContext</code>.  Modify <code>MainWindow.axaml</code> to add the <code>ReactiveUI</code> view and to wrap both the <code>ReactiveUI</code> and <code>SimpleViewModel</code> controls in a <code>TabControl</code> as shown below:</p>
+<p>We can use both <code>ViewModels</code> side by side. To demonstrate this, we will wrap both <code>Views</code> in a <code>TabbedPage</code>. As our properties have the same names, we can just copy &amp; paste the view we have and modify the <code>DataContext</code>.  Modify <code>MainWindow.axaml</code> to add the <code>ReactiveUI</code> view and to wrap both the <code>ReactiveUI</code> and <code>SimpleViewModel</code> controls in a <code>TabControl</code> as shown below:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -2563,10 +2563,10 @@ Note that the lines <code>x:CompileBindings="True"</code> and <code>x:DataType="
         	<span class="nt">&lt;vm:MainWindowViewModel/&gt;</span>
     	<span class="nt">&lt;/Design.DataContext&gt;</span>
 
-	<span class="nt">&lt;TabControl&gt;</span>
+	<span class="nt">&lt;TabbedPage&gt;</span>
 
 		<span class="c">&lt;!-- Our Simple ViewModel --&gt;</span>
-		<span class="nt">&lt;TabItem</span> <span class="na">Header=</span><span class="s">"Simple ViewModel"</span> <span class="nt">&gt;</span>
+		<span class="nt">&lt;ContentPage</span> <span class="na">Header=</span><span class="s">"Simple ViewModel"</span> <span class="nt">&gt;</span>
 			<span class="nt">&lt;StackPanel</span> <span class="na">DataContext=</span><span class="s">"{Binding SimpleViewModel}"</span> <span class="na">Spacing=</span><span class="s">"10"</span><span class="nt">&gt;</span>
 				<span class="nt">&lt;TextBlock&gt;</span>Enter your Name:<span class="nt">&lt;/TextBlock&gt;</span>
 				<span class="nt">&lt;TextBox</span> <span class="na">Text=</span><span class="s">"{Binding Name}"</span> <span class="nt">/&gt;</span>
@@ -2574,10 +2574,10 @@ Note that the lines <code>x:CompileBindings="True"</code> and <code>x:DataType="
 						 <span class="na">IsReadOnly=</span><span class="s">"True"</span>
 						 <span class="na">FontWeight=</span><span class="s">"Bold"</span> <span class="nt">/&gt;</span>
 			<span class="nt">&lt;/StackPanel&gt;</span>
-		<span class="nt">&lt;/TabItem&gt;</span>
+		<span class="nt">&lt;/ContentPage&gt;</span>
 
 		<span class="c">&lt;!-- Our ReactiveViewModel --&gt;</span>
-		<span class="nt">&lt;TabItem</span> <span class="na">Header=</span><span class="s">"Reactive UI"</span> <span class="nt">&gt;</span>
+		<span class="nt">&lt;ContentPage</span> <span class="na">Header=</span><span class="s">"Reactive UI"</span> <span class="nt">&gt;</span>
 			<span class="nt">&lt;StackPanel</span> <span class="na">DataContext=</span><span class="s">"{Binding ReactiveViewModel}"</span> <span class="na">Spacing=</span><span class="s">"10"</span><span class="nt">&gt;</span>
 				<span class="nt">&lt;TextBlock&gt;</span>Enter your Name:<span class="nt">&lt;/TextBlock&gt;</span>
 				<span class="nt">&lt;TextBox</span> <span class="na">Text=</span><span class="s">"{Binding Name}"</span> <span class="nt">/&gt;</span>
@@ -2585,9 +2585,9 @@ Note that the lines <code>x:CompileBindings="True"</code> and <code>x:DataType="
 						 <span class="na">IsReadOnly=</span><span class="s">"True"</span>
 						 <span class="na">FontWeight=</span><span class="s">"Bold"</span> <span class="nt">/&gt;</span>
 			<span class="nt">&lt;/StackPanel&gt;</span>
-		<span class="nt">&lt;/TabItem&gt;</span>
+		<span class="nt">&lt;/ContentPage&gt;</span>
 
-	<span class="nt">&lt;/TabControl&gt;</span>
+	<span class="nt">&lt;/TabbedPage&gt;</span>
 <span class="nt">&lt;/Window&gt;</span></code></pre>
 </div>
 </div>
@@ -2617,7 +2617,7 @@ Note that the lines <code>x:CompileBindings="True"</code> and <code>x:DataType="
 <p><a href="https://www.reactiveui.net" target="_blank" rel="noopener">[ReactiveUI]</a></p>
 </li>
 <li>
-<p><a href="https://docs.microsoft.com/en-us/windows/communitytoolkit/mvvm/introduction" target="_blank" rel="noopener">[CommunityToolkit.MVVM]</a></p>
+<p><a href="https://learn.microsoft.com/en-us/windows/communitytoolkit/mvvm/introduction" target="_blank" rel="noopener">[CommunityToolkit.MVVM]</a></p>
 </li>
 <li>
 <p><a href="https://prismlibrary.com/docs/" target="_blank" rel="noopener">[Prism]</a></p>
@@ -2644,7 +2644,7 @@ Note that the lines <code>x:CompileBindings="True"</code> and <code>x:DataType="
 <p><a href="https://github.com/AvaloniaUI/Avalonia.Samples/tree/main/src/Avalonia.Samples/CompleteApps/SimpleToDoList/" target="_blank" rel="noopener">[ToDo List App]</a></p>
 </li>
 <li>
-<p><a href="https://docs.avaloniaui.net/docs/tutorials/music-store-app/" target="_blank" rel="noopener">[Music Store App]</a></p>
+<p><a href="https://github.com/AvaloniaUI/Avalonia.Samples/tree/main/src/Avalonia.Samples/CompleteApps/Avalonia.MusicStore" target="_blank" rel="noopener">[Music Store App]</a></p>
 </li>
 <li>
 <p><a href="https://github.com/AvaloniaCommunity/awesome-avalonia#tutorials" target="_blank" rel="noopener">[Awesome-Avalonia]</a></p>
@@ -2656,7 +2656,7 @@ Note that the lines <code>x:CompileBindings="True"</code> and <code>x:DataType="
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-05-11 20:39:52 UTC
+Last updated 2026-12-01 22:54:02 +0100
 </div>
 </div>
 </body>
