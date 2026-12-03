@@ -96,7 +96,7 @@ jobs:
           foreach ($proj in $files) {
             Write-Host "🔎 Checking $proj"
 
-            dotnet outdated "$proj" --upgrade --exclude $exclude -vl Major
+            dotnet outdated "$proj" --upgrade --no-restore --exclude $exclude -vl Major
             if ($LASTEXITCODE -ne 0) {
               $upgradeExitCode = $LASTEXITCODE
               Write-Host "::error::Dependency upgrade failed for $proj (exit code $upgradeExitCode)."
