@@ -19,8 +19,8 @@
     <!-- Avalonia diagnostics package -->
     <PackageVersion Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.3" />
     <!-- SkiaSharp 4 for .NET 11 WASM compatibility -->
-    <PackageVersion Include="SkiaSharp" Version="4.159.0" />
-    <PackageVersion Include="SkiaSharp.NativeAssets.WebAssembly" Version="4.159.0" />
+    <PackageVersion Include="SkiaSharp" Version="4.158.1" />
+    <PackageVersion Include="SkiaSharp.NativeAssets.WebAssembly" Version="4.158.1" />
     <!-- Android packages -->
     <PackageVersion Include="Xamarin.AndroidX.Core.SplashScreen" Version="1.0.1.15" />
     <!-- ViewModel-related packages-->
@@ -31,9 +31,9 @@
     <PackageVersion Include="Dapper" Version="2.1.100" />
     <PackageVersion Include="Dapper.AOT" Version="1.1.0" />
     <PackageVersion Include="Dapper.SqlBuilder" Version="2.1.66" />
-    <PackageVersion Include="Microsoft.Data.Sqlite" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Data.Sqlite" Version="11.0.1" />
     <!-- Dependency injection -->
-    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
     <!-- Logging packages -->
     <PackageVersion Include="Serilog" Version="4.4.2" />
     <PackageVersion Include="Serilog.Sinks.File" Version="8.0.0" />
