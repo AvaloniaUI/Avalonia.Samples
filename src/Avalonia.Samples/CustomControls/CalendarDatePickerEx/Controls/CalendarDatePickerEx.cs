@@ -49,6 +49,9 @@ public class CalendarDatePickerEx : CalendarDatePicker
         if (DateTimeHelper.TryAddDays(DateTime.Today, offset, out var selectedDate)
             && BlackoutDates?.Contains(selectedDate) != true)
         {
+            _restoreTextCts?.Cancel();
+            _restoreTextCts = null;
+
             SetCurrentValue(SelectedDateProperty, selectedDate);
             ClearValidationError();
 
