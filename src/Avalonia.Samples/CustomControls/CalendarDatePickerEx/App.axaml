@@ -22,6 +22,7 @@
         <Style Selector="CalendarDatePicker, controls|CalendarDatePickerEx">
             <Setter Property="MinWidth" Value="300" />
             <Setter Property="IsTodayHighlighted" Value="True" />
+            <Setter Property="IsWeekNumberVisible" Value="True" />
         </Style>
     </Application.Styles>
 </Application>
