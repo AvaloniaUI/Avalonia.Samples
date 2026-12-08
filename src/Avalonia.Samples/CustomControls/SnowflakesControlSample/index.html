@@ -2088,7 +2088,7 @@ pre.rouge .gs {
 <p><a href="../../CustomControls/RatingControlSample/index.html">[RatingControlSample]</a></p>
 </li>
 <li>
-<p><a href="https://docs.avaloniaui.net/docs/guides/custom-controls/">[Avalonia-Documentation]</a></p>
+<p><a href="https://docs.avaloniaui.net/docs/custom-controls">[Avalonia-Documentation]</a></p>
 </li>
 </ul>
 </div>
@@ -2109,7 +2109,7 @@ pre.rouge .gs {
 <p>If you need to control each render step</p>
 </li>
 <li>
-<p>if you want to use special things otherwise not available, such as <a href="https://learn.microsoft.com/en-us/dotnet/api/skiasharp?view=skiasharp-2.88">[custom SkiaSharp-drawings]</a></p>
+<p>if you want to use special things otherwise not available, such as <a href="https://learn.microsoft.com/en-us/dotnet/api/skiasharp">[custom SkiaSharp-drawings]</a></p>
 </li>
 </ul>
 </div>
@@ -2455,7 +2455,7 @@ In Avalonia you can use <code>Bounds</code> to get the Controls bounds, which we
 <p>Now it&#8217;s time to add the needed <code>Control</code> to render our game. Therefore, we add a new folder <code>Controls</code> and inside we add a new class <code>SnowflakesControl.cs</code>. This class must inherit <code>Control</code>.</p>
 </div>
 <div class="paragraph">
-<p>The control needs some <a href="https://docs.avaloniaui.net/docs/guides/custom-controls/how-to-create-advanced-custom-controls">[AvaloniaProperties]</a> to allow us to bind to it.</p>
+<p>The control needs some <a href="https://docs.avaloniaui.net/docs/custom-controls">[AvaloniaProperties]</a> to allow us to bind to it.</p>
 </div>
 <table class="tableblock frame-all grid-all stretch">
 <caption class="title">Table 4. Public bindable properties of the SnowflakesControl-class</caption>
@@ -2763,7 +2763,7 @@ In <code>App.axaml</code> set <code>RequestedThemeVariant</code> to <code>"Dark"
 <div class="sect2">
 <h3 id="_bonus_1_implement_a_custom_draw_operation">Bonus 1: Implement a custom draw operation</h3>
 <div class="paragraph">
-<p>If the provided render operations are not enough, you can create a new class which implements <code>ICustomDrawOperation</code>. In this sample we want to display the user score with a nice glow effect using the <a href="https://learn.microsoft.com/en-us/dotnet/api/skiasharp?view=skiasharp-3.119">[<code>SkiaSharp-API</code>]</a>.</p>
+<p>If the provided render operations are not enough, you can create a new class which implements <code>ICustomDrawOperation</code>. In this sample we want to display the user score with a nice glow effect using the <a href="https://learn.microsoft.com/en-us/dotnet/api/skiasharp">[<code>SkiaSharp-API</code>]</a>.</p>
 </div>
 <div class="paragraph">
 <p>The interface requires the following members to be implemented:</p>
@@ -2863,7 +2863,7 @@ In <code>App.axaml</code> set <code>RequestedThemeVariant</code> to <code>"Dark"
     <span class="p">}</span>
 
     <span class="c1">// Otherwise use SkiaSharp to render the text and apply some glow-effect.</span>
-    <span class="c1">// Find the SkiaSharp-API here: https://learn.microsoft.com/en-us/dotnet/api/skiasharp?view=skiasharp-3.119</span>
+    <span class="c1">// Find the SkiaSharp-API here: https://learn.microsoft.com/en-us/dotnet/api/skiasharp</span>
     <span class="k">else</span>
     <span class="p">{</span>
         <span class="k">using</span> <span class="nn">var</span> <span class="n">lease</span> <span class="p">=</span> <span class="n">leaseFeature</span><span class="p">.</span><span class="nf">Lease</span><span class="p">();</span>
@@ -3045,7 +3045,7 @@ This class can be internal as it is only meant to be consumed by the control its
 <p><a href="../../../../index.html#_drawing_samples">Samples.DrawingSamples</a></p>
 </li>
 <li>
-<p><a href="https://github.com/AvaloniaUI/Avalonia/tree/master/samples/RenderDemo">Avalonia.RenderDemo</a></p>
+<p><a href="https://github.com/AvaloniaUI/Avalonia/tree/main/samples/RenderDemo">Avalonia.RenderDemo</a></p>
 </li>
 </ul>
 </div>
@@ -3054,7 +3054,7 @@ This class can be internal as it is only meant to be consumed by the control its
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-04-13 18:32:08 UTC
+Last updated 2026-12-02 20:14:00 UTC
 </div>
 </div>
 </body>

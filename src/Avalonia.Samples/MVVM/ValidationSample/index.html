@@ -2071,7 +2071,7 @@ pre.rouge .gs {
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p>This example will show you how to <a href="https://docs.avaloniaui.net/docs/guides/development-guides/data-validation">[validate properties]</a> and display an error message to the user if the entered values are invalid. For example, if the user should enter their e-mail address into a <code>TextBox</code>, the "@"-character is required and the <code>TextBox</code> may not be empty.</p>
+<p>This example will show you how to <a href="https://docs.avaloniaui.net/docs/app-development/data-validation">[validate properties]</a> and display an error message to the user if the entered values are invalid. For example, if the user should enter their e-mail address into a <code>TextBox</code>, the "@"-character is required and the <code>TextBox</code> may not be empty.</p>
 </div>
 <!-- toc disabled -->
 <h3 id="_difficulty" class="discrete">Difficulty</h3>
@@ -2104,7 +2104,7 @@ pre.rouge .gs {
 <div class="sect2">
 <h3 id="_step_1_enable_data_annotations_validation">Step 1: Enable data annotations validation</h3>
 <div class="paragraph">
-<p>Beginning with Avalonia 12, the <code>DataAnnotations</code> validation is disabled by default. If you want to use this option, you have to <a href="https://docs.avaloniaui.net/docs/guides/development-guides/data-validation#manage-validationplugins">[enable the DataAnnotationsValidator]</a> in your app.</p>
+<p>Beginning with Avalonia 12, the <code>DataAnnotations</code> validation is disabled by default. If you want to use this option, you have to <a href="https://docs.avaloniaui.net/docs/app-development/data-validation#enable-dataannotationsvalidationplugin">[enable the DataAnnotationsValidator]</a> in your app.</p>
 </div>
 <div class="listingblock">
 <div class="title"><strong>Program.cs</strong></div>
@@ -2192,17 +2192,17 @@ pre.rouge .gs {
 <div class="sect2">
 <h3 id="_step_4_set_up_the_view">Step 4: Set up the view</h3>
 <div class="paragraph">
-<p>In <code>MainWindow.axaml</code>, add a <code>TabControl</code>. Inside the <code>TabItem</code>, add a single <code>TextBox</code> which binds to our property <code>EMail</code>.</p>
+<p>In <code>MainWindow.axaml</code>, add a <code>TabbedPage</code>. Inside a new <code>ContentPage</code>, add a single <code>TextBox</code> which binds to our property <code>EMail</code>.</p>
 </div>
 <div class="listingblock">
 <div class="title"><strong>MainWindow.axaml</strong></div>
 <div class="content">
-<pre class="rouge highlight"><code data-lang="xml"><span class="nt">&lt;TabControl</span> <span class="na">TabStripPlacement=</span><span class="s">"Bottom"</span><span class="nt">&gt;</span>
+<pre class="rouge highlight"><code data-lang="xml"><span class="nt">&lt;TabbedPage&gt;</span>
     <span class="c">&lt;!--Validation using DataAnnotations--&gt;</span>
-    <span class="nt">&lt;TabItem</span> <span class="na">Header=</span><span class="s">"DataAnnotations"</span><span class="nt">&gt;</span>
+    <span class="nt">&lt;ContentPage</span> <span class="na">Header=</span><span class="s">"DataAnnotations"</span><span class="nt">&gt;</span>
         <span class="nt">&lt;TextBox</span> <span class="na">Text=</span><span class="s">"{Binding ValidationUsingDataAnnotationViewModel.EMail}"</span> <span class="nt">/&gt;</span>
-    <span class="nt">&lt;/TabItem&gt;</span>
-<span class="nt">&lt;/TabControl&gt;</span></code></pre>
+    <span class="nt">&lt;/ContentPage&gt;</span>
+<span class="nt">&lt;/TabbedPage&gt;</span></code></pre>
 </div>
 </div>
 </div>
@@ -2493,17 +2493,17 @@ pre.rouge .gs {
 <div class="sect2">
 <h3 id="_step_5_set_up_the_view">Step 5: Set up the view</h3>
 <div class="paragraph">
-<p>Let&#8217;s add another <code>TabItem</code> to the <code>TabControl</code> in <code>MainWindow.axaml</code>:</p>
+<p>Let&#8217;s add another <code>ContentPage</code> to the <code>TabbedPage</code> in <code>MainWindow.axaml</code>:</p>
 </div>
 <div class="listingblock">
 <div class="title"><strong>MainWindow.axaml</strong></div>
 <div class="content">
-<pre class="rouge highlight"><code data-lang="xml"><span class="nt">&lt;TabControl</span> <span class="na">TabStripPlacement=</span><span class="s">"Bottom"</span><span class="nt">&gt;</span>
+<pre class="rouge highlight"><code data-lang="xml"><span class="nt">&lt;TabbedPage</span> <span class="na">TabStripPlacement=</span><span class="s">"Bottom"</span><span class="nt">&gt;</span>
     <span class="c">&lt;!--Validation using INotifyDataErrorInfo--&gt;</span>
-    <span class="nt">&lt;TabItem</span> <span class="na">Header=</span><span class="s">"INotifyDataErrorInfo"</span><span class="nt">&gt;</span>
+    <span class="nt">&lt;ContentPage</span> <span class="na">Header=</span><span class="s">"INotifyDataErrorInfo"</span><span class="nt">&gt;</span>
         <span class="nt">&lt;TextBox</span> <span class="na">Text=</span><span class="s">"{Binding ValidationUsingINotifyDataErrorInfoViewModel.EMail}"</span> <span class="nt">/&gt;</span>
-    <span class="nt">&lt;/TabItem&gt;</span>
-<span class="nt">&lt;/TabControl&gt;</span></code></pre>
+    <span class="nt">&lt;/ContentPage&gt;</span>
+<span class="nt">&lt;/TabbedPage&gt;</span></code></pre>
 </div>
 </div>
 </div>
@@ -2519,18 +2519,6 @@ pre.rouge .gs {
 </div>
 <div class="paragraph">
 <p>&#160;</p>
-</div>
-<div class="admonitionblock note">
-<table>
-<tr>
-<td class="icon">
-<i class="fa icon-note" title="Note"></i>
-</td>
-<td class="content">
-<strong>Note:</strong> Some <code>MVVM</code> frameworks, like the <a href="https://learn.microsoft.com/en-us/windows/communitytoolkit/mvvm/observablevalidator">[Windows MVVM Community Toolkit]</a>, implement the <code>INotifyDataErrorInfo</code> interface and use <a href="https://learn.microsoft.com/en-us/dotnet/api/system.componentmodel.dataannotations.validationattribute">[<code>DataAnnotations</code>]</a> to run the validation. In this case, you may end up seeing your validation twice. Consider <a href="https://docs.avaloniaui.net/docs/guides/development-guides/data-validation#manage-validationplugins">[disabling one of the validators]</a> in your app.
-</td>
-</tr>
-</table>
 </div>
 </div>
 </div>
@@ -2633,17 +2621,17 @@ pre.rouge .gs {
 <div class="sect2">
 <h3 id="_step_3_set_up_the_view">Step 3: Set up the view</h3>
 <div class="paragraph">
-<p>Add another <code>TabItem</code> to the <code>TabControl</code> in <code>MainWindow.axaml</code>.</p>
+<p>Add another <code>ContentPage</code> to the <code>TabControl</code> in <code>MainWindow.axaml</code>.</p>
 </div>
 <div class="listingblock">
 <div class="title"><strong>MainWindow.axaml</strong></div>
 <div class="content">
-<pre class="rouge highlight"><code data-lang="xml"><span class="nt">&lt;TabControl</span> <span class="na">TabStripPlacement=</span><span class="s">"Bottom"</span><span class="nt">&gt;</span>
+<pre class="rouge highlight"><code data-lang="xml"><span class="nt">&lt;TabbedPage&gt;</span>
     <span class="c">&lt;!--Validation using Exceptions in setter--&gt;</span>
-    <span class="nt">&lt;TabItem</span> <span class="na">Header=</span><span class="s">"ExceptionInsideSetter"</span><span class="nt">&gt;</span>
+    <span class="nt">&lt;ContentPage</span> <span class="na">Header=</span><span class="s">"ExceptionInsideSetter"</span><span class="nt">&gt;</span>
         <span class="nt">&lt;TextBox</span> <span class="na">Text=</span><span class="s">"{Binding ValidationUsingExceptionInsideSetterViewModel.EMail}"</span> <span class="nt">/&gt;</span>
-    <span class="nt">&lt;/TabItem&gt;</span>
-<span class="nt">&lt;/TabControl&gt;</span></code></pre>
+    <span class="nt">&lt;/ContentPage&gt;</span>
+<span class="nt">&lt;/TabbedPage&gt;</span></code></pre>
 </div>
 </div>
 </div>
@@ -2684,7 +2672,7 @@ pre.rouge .gs {
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-09-06 12:12:51 UTC
+Last updated 2026-12-02 20:14:00 UTC
 </div>
 </div>
 </body>

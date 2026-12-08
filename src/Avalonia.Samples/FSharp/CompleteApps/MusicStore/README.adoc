@@ -77,7 +77,7 @@ The tutorial covers:
 == Running This Sample
 
 . Open the solution in your IDE (Visual Studio, JetBrains Rider, or VS Code with Ionide)
-. Ensure you have .NET 10.0 SDK installed
+. Ensure you have .NET 11.0 SDK installed
 . Build and run the project
 . Click the store icon to search for albums
 . Type a search term and select albums to add to your collection
@@ -117,6 +117,6 @@ The tutorial covers:
 
 // * link:https://asciidoc.org[AsciiDoc Documentation]
 // * link:https://powerman.name/doc/asciidoc-compact[AsciiDoc Compact Cheat Sheet]
-* link:https://docs.avaloniaui.net/docs/concepts/the-mvvm-pattern/[Avalonia MVVM Pattern Documentation]
+* link:https://docs.avaloniaui.net/docs/fundamentals/the-mvvm-pattern[Avalonia MVVM Pattern Documentation]
 * link:https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/[CommunityToolkit.Mvvm Documentation]
 * link:https://fsharp.org/[F# Documentation]

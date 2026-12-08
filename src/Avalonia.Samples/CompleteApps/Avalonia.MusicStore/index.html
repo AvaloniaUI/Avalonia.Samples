@@ -2043,7 +2043,7 @@ pre.rouge .gs {
 </li>
 <li><a href="#_the_solution">The Solution</a>
 <ul class="sectlevel2">
-<li><a href="#_1_create_a_new_project">1, Create a New Project</a></li>
+<li><a href="#_create_a_new_project">Create a New Project</a></li>
 <li><a href="#_window_styling">Window Styling</a></li>
 <li><a href="#_add_and_layout_controls">Add and Layout Controls</a></li>
 <li><a href="#_button_command">Button Command</a></li>
@@ -2113,7 +2113,7 @@ This is a more advanced tutorial. The 'To Do List App' is a recommended prerequi
 <i class="fa icon-note" title="Note"></i>
 </td>
 <td class="content">
-For information and background on the concept of the MVVM pattern, see <a href="https://docs.avaloniaui.net/docs/concepts/the-mvvm-pattern/">[here]</a>.
+For information and background on the concept of the MVVM pattern, see <a href="https://docs.avaloniaui.net/docs/fundamentals/the-mvvm-pattern">[here]</a>.
 </td>
 </tr>
 </table>
@@ -2124,7 +2124,7 @@ For information and background on the concept of the MVVM pattern, see <a href="
 <div class="ulist">
 <ul>
 <li>
-<p>Some basics about C# and <a href="https://docs.avaloniaui.net/docs/get-started/test-drive/">[XAML]</a></p>
+<p>Some basics about C# and <a href="https://docs.avaloniaui.net/docs/get-started/starter-tutorial">[XAML]</a></p>
 </li>
 <li>
 <p>What the <a href="../../MVVM/BasicMvvmSample">[MVVM -pattern]</a> (Model-View-ViewModel) is and how it works</p>
@@ -2152,7 +2152,7 @@ Some sections are optional. You can skip these if you want to.
 <div class="sect2">
 <h3 id="_mvvm_pattern">MVVM pattern</h3>
 <div class="paragraph">
-<p>For information and background on the concept of the MVVM pattern, refer to the official documentation <a href="https://docs.avaloniaui.net/docs/concepts/the-mvvm-pattern/">[here]</a>.</p>
+<p>For information and background on the concept of the MVVM pattern, refer to the official documentation <a href="https://docs.avaloniaui.net/docs/fundamentals/the-mvvm-pattern">[here]</a>.</p>
 </div>
 </div>
 <div class="sect2">
@@ -2167,7 +2167,7 @@ Some sections are optional. You can skip these if you want to.
 <h2 id="_the_solution">The Solution</h2>
 <div class="sectionbody">
 <div class="sect2">
-<h3 id="_1_create_a_new_project">1, Create a New Project</h3>
+<h3 id="_create_a_new_project">Create a New Project</h3>
 <div class="paragraph">
 <p>Before you can start programming, you will have to create a new project for the app. Please see the <a href="https://docs.avaloniaui.net/docs/get-started/">[getting started guide]</a> if you need help installing Avalonia and setting up your IDE.</p>
 </div>
@@ -2227,14 +2227,14 @@ The file names may differ a little. For example "MainViewModel.cs" may be named 
 </div>
 <div id="prepare-project-for-partial-properties" class="paragraph">
 <p>In the opened .csproj file, ensure you have the correct CommunityToolkit.Mvvm package version no older than 8.4.2 and
-Avalonia version no older than 11.3.0 or 12.0.0.</p>
+Avalonia version no older than 12.0.0.</p>
 </div>
 <div class="listingblock">
 <div class="title">Update nuget packages</div>
 <div class="content">
-<pre class="rouge highlight"><code data-lang="xml"><span class="nt">&lt;PackageReference</span> <span class="na">Include=</span><span class="s">"Avalonia"</span> <span class="na">Version=</span><span class="s">"12.0.0"</span> <span class="nt">/&gt;</span>
-<span class="nt">&lt;PackageReference</span> <span class="na">Include=</span><span class="s">"Avalonia.Desktop"</span> <span class="na">Version=</span><span class="s">"12.0.0"</span> <span class="nt">/&gt;</span>
-<span class="nt">&lt;PackageReference</span> <span class="na">Include=</span><span class="s">"Avalonia.Themes.Fluent"</span> <span class="na">Version=</span><span class="s">"12.0.0"</span> <span class="nt">/&gt;</span>
+<pre class="rouge highlight"><code data-lang="xml"><span class="nt">&lt;PackageReference</span> <span class="na">Include=</span><span class="s">"Avalonia"</span> <span class="na">Version=</span><span class="s">"12.2.0"</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;PackageReference</span> <span class="na">Include=</span><span class="s">"Avalonia.Desktop"</span> <span class="na">Version=</span><span class="s">"12.2.0"</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;PackageReference</span> <span class="na">Include=</span><span class="s">"Avalonia.Themes.Fluent2"</span> <span class="na">Version=</span><span class="s">"12.2.0"</span> <span class="nt">/&gt;</span>
 <span class="nt">&lt;PackageReference</span> <span class="na">Include=</span><span class="s">"CommunityToolkit.Mvvm"</span> <span class="na">Version=</span><span class="s">"8.4.2"</span> <span class="nt">/&gt;</span></code></pre>
 </div>
 </div>
@@ -2280,7 +2280,7 @@ might need to display,</p></td>
 <i class="fa icon-note" title="Note"></i>
 </td>
 <td class="content">
-To explore the concepts behind the MVVM pattern, and when is appropriate to use it, see <a href="https://docs.avaloniaui.net/docs/concepts/the-mvvm-pattern/">[Avalonia-docs]</a>
+To explore the concepts behind the MVVM pattern, and when is appropriate to use it, see <a href="https://docs.avaloniaui.net/docs/fundamentals/the-mvvm-pattern">[Avalonia-docs]</a>
 </td>
 </tr>
 </table>
@@ -2801,7 +2801,7 @@ If you want to see how this method is executes, you can place a debug breakpoint
 <i class="fa icon-note" title="Note"></i>
 </td>
 <td class="content">
-For more information about the concept of data binding, see <a href="https://docs.avaloniaui.net/docs/basics/data/data-binding">[here]</a>.
+For more information about the concept of data binding, see <a href="https://docs.avaloniaui.net/docs/data-binding/introduction-to-data-binding">[here]</a>.
 </td>
 </tr>
 </table>
@@ -3203,7 +3203,7 @@ This message will be sent by the view model when it needs to show the dialog.</p
 <i class="fa icon-note" title="Note"></i>
 </td>
 <td class="content">
-For full information on the dock panel control, see the reference <a href="https://docs.avaloniaui.net/docs/reference/controls/dockpanel">[here]</a>.
+For full information on the dock panel control, see the reference <a href="https://docs.avaloniaui.net/controls/layout/panels/dockpanel">[here]</a>.
 </td>
 </tr>
 </table>
@@ -3218,7 +3218,7 @@ For full information on the dock panel control, see the reference <a href="https
 <i class="fa icon-note" title="Note"></i>
 </td>
 <td class="content">
-This is a common pattern of UI Composition, to read about this concept, see <a href="https://docs.avaloniaui.net/docs/concepts/ui-composition">[here]</a>.
+This is a common pattern of UI Composition, to read about this concept, see <a href="https://docs.avaloniaui.net/docs/fundamentals/ui-composition">[here]</a>.
 </td>
 </tr>
 </table>
@@ -3704,7 +3704,7 @@ Note that the partial property syntax was introduced in C# 13 Community Toolkit 
 <i class="fa icon-note" title="Note"></i>
 </td>
 <td class="content">
-For more details about the <strong>data template</strong> concept, see <a href="https://docs.avaloniaui.net/docs/concepts/templates/">[here]</a>.
+For more details about the <strong>data template</strong> concept, see  <a href="https://docs.avaloniaui.net/docs/data-templates/introduction-to-data-templates">[here]</a>.
 </td>
 </tr>
 </table>
@@ -5167,7 +5167,7 @@ You can learn more about the <code>IEquatable&lt;T&gt;</code> interface and over
 <p>As you can see this method uses the album service to load the list of albums from the disk cache. It then transforms each data model (<code>Album</code> class) into a view model (<code>AlbumViewModel</code> class). After this all the album view models are added to the observable collection - this will instantly update the UI with the text data for the albums.</p>
 </div>
 <div class="paragraph">
-<p>Your next step is to schedule the <code>LoadAlbum</code> method to run when the app starts:</p>
+<p>Your next step is to schedule the <code>LoadAlbums</code> method to run when the app starts:</p>
 </div>
 <div class="ulist">
 <ul>
@@ -5227,7 +5227,7 @@ You can learn more about the <code>IEquatable&lt;T&gt;</code> interface and over
 <i class="fa icon-tip" title="Tip"></i>
 </td>
 <td class="content">
-To learn more about targeting applications for iOS (Apple) platforms, see <a href="https://docs.avaloniaui.net/docs/guides/platforms/ios">[here]</a>.
+To learn more about targeting applications for iOS (Apple) platforms, see <a href="https://docs.avaloniaui.net/docs/platform-specific-guides/ios">[here]</a>.
 </td>
 </tr>
 </table>
@@ -5239,7 +5239,7 @@ To learn more about targeting applications for iOS (Apple) platforms, see <a hre
 <i class="fa icon-tip" title="Tip"></i>
 </td>
 <td class="content">
-To learn more about targeting applications for Android mobile devices, see <a href="https://docs.avaloniaui.net/docs/guides/platforms/android">[here]</a>
+To learn more about targeting applications for Android mobile devices, see <a href="https://docs.avaloniaui.net/docs/platform-specific-guides/android">[here]</a>
 </td>
 </tr>
 </table>
@@ -5251,7 +5251,7 @@ To learn more about targeting applications for Android mobile devices, see <a hr
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-05-14 20:41:13 UTC
+Last updated 2026-12-02 20:14:00 UTC
 </div>
 </div>
 </body>
