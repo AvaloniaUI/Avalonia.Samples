@@ -110,7 +110,7 @@ Each sample is tagged with its difficulty. The degree of difficulty describes ho
 
 |===
 
-=== DesktopIntegration-Samples
+=== 🖥️ DesktopIntegration-Samples
 
 [cols="25h,25,50"]
 |===
@@ -181,6 +181,10 @@ Each sample is tagged with its difficulty. The degree of difficulty describes ho
 [cols="25h,25,50"]
 |===
 | Sample | Difficulty | Buzz-Words
+
+| link:src/Avalonia.Samples/CustomControls/CalendarDatePickerEx[CalendarDatePickerEx Sample]
+| 🐔 Normal
+| Extending controls, custom parser, custom control theme
 
 | link:src/Avalonia.Samples/CustomControls/RatingControlSample[RatingControl Sample]
 | 🐔 Normal

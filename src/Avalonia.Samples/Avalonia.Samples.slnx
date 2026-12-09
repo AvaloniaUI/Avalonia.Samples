@@ -54,4 +54,12 @@
     <Project Path="ViewInteraction/DialogManagerSample/DialogManagerSample.csproj" />
     <Project Path="ViewInteraction/MvvmDialogSample/MvvmDialogSample.csproj" />
   </Folder>
+  <Folder Name="/_docs/">
+    <File Path="..\..\README.adoc" />
+    <File Path="..\..\_docs\AsciiDoc-Template\README.adoc" />
+  </Folder>
+  <Folder Name="/_docs/Templates/">
+    <File Path="..\..\_docs\AsciiDoc-Template\README.adoc" />
+    <File Path="..\..\_docs\Markdown-Template\README.md" />
+  </Folder>
 </Solution>
