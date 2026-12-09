@@ -1,4 +1,4 @@
-= Enter the Title here
+= CalendarDatePickerEx Sample
 // --- D O N ' T    T O U C H   T H I S    S E C T I O N ---
 ifndef::env-github[]
 :toc: left
@@ -27,7 +27,7 @@ endif::[]
 // Write a short summary here what this examples does
 This example will show you how to extend any Avalonia control and add new functionality to it. In this case we will extend the CalendarDatePicker control and add a custom parser to it as well as additional commands.
 
-The custom parser will allow us to enter dates as relative dates, e.g. "0" for today, "-1" for yesterday, "+1" for tomorrow, etc. The additional commands will allow us to quickly set the date to today, yesterday or tomorrow.
+The custom parser will allow us to enter dates as relative dates, e.g. "`0`" for today, "`-1`" for yesterday, "`+1`" for tomorrow, etc. The additional commands will allow us to quickly set the date to today, yesterday or tomorrow.
 
 
 // --- D O N ' T    T O U C H   T H I S    S E C T I O N ---
@@ -46,7 +46,7 @@ toc::[]
 === Buzz-Words
 
 // Write some buzz-words here. You can separate them by ", "
-custom control, extending controls, custom parser, custom control theme
+extending controls, custom parser, custom control theme
 
 == Before we start
 
@@ -60,7 +60,7 @@ You should have a basic knowledge about Avalonia controls, styles, templates and
 
 === Step 1: Set up a new Avalonia project
 
-In this sample we will create a new Avalonia project and add a new custom control to it. In a real world scenario you would probably add the custom control to a shared library and reference it from your main project.
+In this sample we will create a new Avalonia project and add a new custom control to it. In a real-world scenario you would probably add the custom control to a shared library and reference it from your main project.
 
 === Step 2: Create a custom parser
 
@@ -68,7 +68,7 @@ We want to extend the CalendarDatePicker control and add a custom parser to it. 
 
 TIP: Avalonia is open source, so you can also grab the source code of the control you want to extend to understand how it works. You can find the source code of the CalendarDatePicker control here: [https://github.com/AvaloniaUI/Avalonia/tree/main/src/Avalonia.Controls/CalendarDatePicker].
 
-In the link:https://docs.avaloniaui.net/api/avalonia/controls/calendardatepicker#uid-de14fbd1f9[[API docs\]] we found, that the CalendarDatePicker control has a property called `TextConverter`, which accepts an object of type `IValueConverter`. This property is used to convert the text entered by the user into a DateTime object. We will create a new class called `ShorthandDateConverter` inside the `Helper` folder, that implements the `IValueConverter` interface and add our custom parsing logic to it.
+In the link:https://docs.avaloniaui.net/api/avalonia/controls/calendardatepicker#uid-de14fbd1f9[[API docs\]] we found that the CalendarDatePicker control has a property called `TextConverter`, which accepts an object of type `IValueConverter`. This property is used to convert the text entered by the user into a DateTime object. We will create a new class called `ShorthandDateConverter` inside the `Helper` folder, that implements the `IValueConverter` interface and add our custom parsing logic to it.
 
 Below is a reduced version of the `ShorthandDateConverter` class. You can find the full source code of the class in the sample project.
 
@@ -188,7 +188,7 @@ TIP: In this sample we accept any object as the offset parameter and try to pars
 
 For the full source code of the `CalendarDatePickerEx` class, please refer to the sample project.
 
-==== Step 4.3: Add a custom ContextFylout to our CalendarDatePicker control
+==== Step 4.3: Add a custom ContextFlyout to our CalendarDatePicker control
 
 In Avalonia any `TemplatedControl` needs a `ControlTheme` to define its visual appearance. In case we don't want to alter the visual appearance of the control, we can just re-use the `ControlTheme` of the base class. After that, you can just run the sample and should see the control already.
 
@@ -204,12 +204,12 @@ WARNING: Remember to comment out or delete the `StyleKeyOverride` property in th
 
 TIP: You can base your new `ControlTheme` still on the base class and just alter the parts you really want to alter. 
 
-TIP: In case you want to modify the `ControlTemplate` you can use the https://avaloniaui.net/devtools[[Avalonia-DevTools\]] to inspect the current theme or lookup the original `ControlTheme` in the  https://github.com/AvaloniaUI/Avalonia/blob/main/src/Avalonia.Themes.Fluent2/Controls/CalendarDatePicker.axaml[[source code\]]. 
+TIP: In case you want to modify the `ControlTemplate` you can use the https://avaloniaui.net/devtools[[Avalonia-DevTools\]] to inspect the current theme or look up the original `ControlTheme` in the  https://github.com/AvaloniaUI/Avalonia/blob/main/src/Avalonia.Themes.Fluent2/Controls/CalendarDatePicker.axaml[[source code\]]. 
 
 [source,php]
 .CalendarDatePickerExTheme.axaml
 ----
-<!-- Define const values as resouces, since the XAML-compiler will otherwise forward a string to our command -->
+<!-- Define const values as resources, since the XAML-compiler will otherwise forward a string to our command -->
 <x:Int32 x:Key="TodayOffset">0</x:Int32>
 [...]
 
@@ -247,7 +247,7 @@ The default behavior is that invalid text will reset the date to the last valid 
 * `protected override void OnDateValidationError(CalendarDatePickerDateValidationErrorEventArgs e)`
 * `protected override void OnPropertyChanged(AvaloniaPropertyChangedEventArgs change)`
 
-Please look-up the link:Controls/CalendarDatePickerEx.cs[[source code\]] for details. 
+Please refer to the link:Controls/CalendarDatePickerEx.cs[[source code\]] for details. 
 
 == Related 
 
