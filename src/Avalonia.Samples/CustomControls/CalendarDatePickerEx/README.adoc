@@ -249,6 +249,10 @@ The default behavior is that invalid text will reset the date to the last valid 
 
 Please refer to the link:Controls/CalendarDatePickerEx.cs[[source code\]] for details. 
 
+=== Step 5: See it in action
+
+video::_docs/Result.webm[title="Result"]
+
 == Related 
 
 // Any related information or further readings goes here.
