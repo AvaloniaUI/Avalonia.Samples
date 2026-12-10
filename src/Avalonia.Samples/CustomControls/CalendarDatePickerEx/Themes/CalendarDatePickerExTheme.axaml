@@ -1,0 +1,49 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:controls="clr-namespace:CalendarDatePickerEx.Controls">
+    <Design.PreviewWith>
+        <Border Padding="10" Width="500" Height="500">
+            <StackPanel>
+                <controls:CalendarDatePickerEx />
+            </StackPanel>
+        </Border>
+    </Design.PreviewWith>
+
+    <!-- Define const values as resouces, since the XAML-compiler will otherwise forward a string to our command -->
+    <x:Int32 x:Key="TodayOffset">0</x:Int32>
+    <x:Int32 x:Key="YesterdayOffset">-1</x:Int32>
+    <x:Int32 x:Key="TomorrowOffset">1</x:Int32>
+
+    <!-- Define a shared MenuFlyout -->
+    <MenuFlyout x:Key="CalendarExMenuFlyout">
+        <MenuItem Header="Today [0]"
+                  Command="{Binding $parent[controls:CalendarDatePickerEx].SelectDayOffset}"
+                  CommandParameter="{StaticResource TodayOffset}" />
+        <MenuItem Header="Yesterday [-1]"
+                  Command="{Binding $parent[controls:CalendarDatePickerEx].SelectDayOffset}"
+                  CommandParameter="{StaticResource YesterdayOffset}" />
+        <MenuItem Header="Tomorrow [+1]"
+                  Command="{Binding $parent[controls:CalendarDatePickerEx].SelectDayOffset}"
+                  CommandParameter="{StaticResource TomorrowOffset}" />
+    </MenuFlyout>
+
+    <ControlTheme x:Key="{x:Type controls:CalendarDatePickerEx}"
+                  TargetType="controls:CalendarDatePickerEx"
+                  BasedOn="{StaticResource {x:Type CalendarDatePicker}}">
+        <Setter Property="ContextFlyout" Value="{StaticResource CalendarExMenuFlyout}" />
+        <Setter Property="IsWeekNumberVisible" Value="True" />
+
+        <!-- Add a button with a dropdown inside the TextBox-->
+        <Style Selector="^ /template/ TextBox#PART_TextBox">
+            <Setter Property="InnerRightContent">
+                <Template>
+                    <Button Theme="{StaticResource FluentTextBoxButton}"
+                            Flyout="{StaticResource CalendarExMenuFlyout}">
+                        <PathIcon Data="{DynamicResource DropDownPathData}"
+                                  Width="{DynamicResource DropDownIconSize}"></PathIcon>
+                    </Button>
+                </Template>
+            </Setter>
+        </Style>
+    </ControlTheme>
+</ResourceDictionary>
