@@ -9,18 +9,14 @@ open System.Threading.Tasks
 open System.Collections.Concurrent
 open MusicStore.Models
 
-/// Private DTOs for deserializing the iTunes Search API response
-[<CLIMutable>]
-type private ItunesAlbum = {
-    ArtistName: string
-    CollectionName: string
-    ArtworkUrl100: string
-}
+/// DTOs for deserializing the iTunes Search API response
+type ItunesAlbum() =
+    member val ArtistName = "" with get, set
+    member val CollectionName = "" with get, set
+    member val ArtworkUrl100 = "" with get, set
 
-[<CLIMutable>]
-type private ItunesSearchResult = {
-    Results: ItunesAlbum[]
-}
+type ItunesSearchResult() =
+    member val Results: ItunesAlbum[] = Array.empty with get, set
 
 /// Provides album search, cover-art loading, and local cache persistence
 /// by calling the Apple iTunes Web API.
@@ -75,10 +71,13 @@ type AlbumService() =
                 let result = JsonSerializer.Deserialize<ItunesSearchResult>(json, s_jsonOptions)
 
                 let results =
-                    result.Results
-                    |> Seq.map (fun x ->
-                        let cover = x.ArtworkUrl100.Replace("100x100bb", "600x600bb")
-                        new Album(x.ArtistName, x.CollectionName, cover))
+                    if obj.ReferenceEquals(result, null) || isNull result.Results then
+                        Seq.empty<Album>
+                    else
+                        result.Results
+                        |> Seq.map (fun x ->
+                            let cover = x.ArtworkUrl100.Replace("100x100bb", "600x600bb")
+                            new Album(x.ArtistName, x.CollectionName, cover))
 
                 return results
         }

@@ -25,44 +25,41 @@ type MusicStoreViewModel() as this =
 
     let doSearch (term: string option) =
         task {
-            // set busy
-            this.IsBusy <- true
-
             // clear results
             searchResults.Clear()
 
             if _cancellationTokenSource.IsSome then
                 // cancel any ongoing search
                 _cancellationTokenSource.Value.Cancel()
-                _cancellationTokenSource.Value.Dispose()
-                _cancellationTokenSource <- None
 
-            _cancellationTokenSource <- Some(new CancellationTokenSource())
+            let cancellationTokenSource = new CancellationTokenSource()
+            _cancellationTokenSource <- Some cancellationTokenSource
+            // set busy after canceling the previous search
+            this.IsBusy <- true
 
-            match _cancellationTokenSource.IsNone with
-            | true -> ()
-            | false ->
-
-                let cancellationToken = _cancellationTokenSource.Value.Token
-                // call async search
-                let! albums = s_albumService.SearchAsync term
-                albums |> Seq.map AlbumViewModel |> Seq.iter searchResults.Add
+            try
+                try
+                    let cancellationToken = cancellationTokenSource.Token
+                    // call async search
+                    let! albums = s_albumService.SearchAsync term
+                    albums |> Seq.map AlbumViewModel |> Seq.iter searchResults.Add
 #if DEBUG
-                Debug.WriteLine $"Search for '{term}' returned {searchResults.Count} results"
+                    Debug.WriteLine $"Search for '{term}' returned {searchResults.Count} results"
 #endif
 
-                // load covers
-                if not cancellationToken.IsCancellationRequested then
-                    do! this.LoadCovers(cancellationToken)
-
-                // clean up cancellation token source
-                if _cancellationTokenSource.IsSome then
-                    _cancellationTokenSource.Value.Cancel()
-                    _cancellationTokenSource.Value.Dispose()
+                    // load covers
+                    if not cancellationToken.IsCancellationRequested then
+                        do! this.LoadCovers(cancellationToken)
+                with _ ->
+                    ()
+            finally
+                match _cancellationTokenSource with
+                | Some activeSource when obj.ReferenceEquals(activeSource, cancellationTokenSource) ->
                     _cancellationTokenSource <- None
+                    this.IsBusy <- false
+                | _ -> ()
 
-            // unset busy
-            this.IsBusy <- false
+                cancellationTokenSource.Dispose()
         }
         :> Task
 
